@@ -1,15 +1,23 @@
-* [ ] _requests load at "acceptable speeds"_
+* [ ] __merge `redesign` branch into `master` branch__
+
+Should it be merged into `dev` before being merged into `master`?
+
+* [ ] __change from testing modes into production modes__
+
+Things like Stripe Checkout should be shifted into production and tested (using company credit card?).
+
+* [ ] __requests load at "acceptable speeds"__
 
 This includes things like AJAX requests (used for the autocomplete functions) and should be a function of the cash we're dumping into Heroku dynos
 
-* [ ] _static assets load properly_
+* [ ] __static assets load properly__
 
 This includes images for news articles, agencies, and jurisdictions. Also includes compilation and compression of SCSS, CSS, and JS assets.
 
-* [ ] _choose featured requests for cloning_
+* [ ] __choose featured requests for cloning__
 
 Need to unfeature all requests that we do not want displayed in the "Clone These Requests" section of the request composer
 
-* [ ] _clean up requests to have proper information in `requested_docs` field_
+* [ ] __clean up requests to have proper information in `requested_docs` field__
 
 If this doesn't work, we will have to limit the clone functionality until it does.
