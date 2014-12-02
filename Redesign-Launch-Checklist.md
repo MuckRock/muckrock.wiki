@@ -22,7 +22,7 @@ Need to unfeature all requests that we do not want displayed in the "Clone These
 
 If this doesn't work, we will have to limit the clone functionality until it does.
 
-* [ ] __ensure 'basic' functionality works__
+* [ ] __ensure basic functionality works__
 
 Ensure we can create:
 * requests
@@ -37,3 +37,11 @@ Ensure we can update:
   * files
   * notes
 * accounts
+
+* [ ] __ensure advanced functionality works__
+
+Ensure we can create:
+* payments
+* crowdfunds
+* crazy-huge multi-requests
+* all request file types
