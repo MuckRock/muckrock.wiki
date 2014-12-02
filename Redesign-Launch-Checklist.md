@@ -32,8 +32,8 @@ Ensure we can create:
 
 Ensure we can update:
 * requests
-** drafts
-** comms
-** files
-** notes
+  * drafts
+  * comms
+  * files
+  * notes
 * accounts
