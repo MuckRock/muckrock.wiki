@@ -21,3 +21,19 @@ Need to unfeature all requests that we do not want displayed in the "Clone These
 * [ ] __clean up requests to have proper information in `requested_docs` field__
 
 If this doesn't work, we will have to limit the clone functionality until it does.
+
+* [ ] __ensure 'basic' functionality works__
+
+Ensure we can create:
+* requests
+* multi-requests
+* questions
+* accounts
+
+Ensure we can update:
+* requests
+** drafts
+** comms
+** files
+** notes
+* accounts
