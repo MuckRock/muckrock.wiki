@@ -6,6 +6,8 @@ Should it be merged into `dev` before being merged into `master`?
 
 Things like Stripe Checkout should be shifted into production and tested (using company credit card?).
 
+* [ ] __ensure search indexes are built/rebuilt property__
+
 * [ ] __requests load at "acceptable speeds"__
 
 This includes things like AJAX requests (used for the autocomplete functions) and should be a function of the cash we're dumping into Heroku dynos
