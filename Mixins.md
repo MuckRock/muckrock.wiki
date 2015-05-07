@@ -24,8 +24,8 @@ We can start as simple as we need to, but mix ins should:
 
 [Allan](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60831405):
 
-1) Does this supersede Shawn's issue? If so, close/delete that one.
-2) This seems like something that should be a Pro-only feature.
+1. Does this supersede Shawn's issue? If so, close/delete that one.
+2. This seems like something that should be a Pro-only feature.
 
 ---
 
@@ -33,7 +33,7 @@ We can start as simple as we need to, but mix ins should:
 
 Sorry, I asked Shawn for feedback via email. Lesson learned about backchannel confusion.
 
-1) Yes. Closed.
+1. Yes. Closed.
 
 Regarding Pro, Shawn suggested the same thing. My arguments against:
 
