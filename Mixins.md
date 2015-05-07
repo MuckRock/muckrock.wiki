@@ -2,11 +2,20 @@
 
 Users should be able to design and save _mixins_ that contain repeatable, boilerplate language.
 
-> For example, if a journalist regularly includes a few paragraphs about their professional background, they should be able to save that and then, when on the generate request page, have it be included with a single click.
+For example, if a journalist regularly includes a few paragraphs about their professional background, they should be able to save that and then, when on the generate request page, have it be included with a single click.
+
+Any communication created on MuckRock by a user should be a composition of mixins. <-- Too far?
+
+## Data
+
+* Title
+* Description (answering 'why does this mixin exist?')
+* Text (that the mixin should substitute into the communication)
+* An attached file
 
 # Conversation
 
-[Michael](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60836974):
+[**Michael**](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60836974)
 
 Users should be able to save and design "mix ins" that either supplement or replace wizard language.
 
@@ -30,14 +39,14 @@ We can start as simple as we need to, but mix ins should:
 
 ---
 
-[Allan](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60831405):
+[**Allan**](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60831405)
 
 1. Does this supersede Shawn's issue? If so, close/delete that one.
 2. This seems like something that should be a Pro-only feature.
 
 ---
 
-[Michael](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60836974):
+[**Michael**](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60836974)
 
 Sorry, I asked Shawn for feedback via email. Lesson learned about backchannel confusion.
 
@@ -56,18 +65,12 @@ The mixins name is probably bad and if you think of a better one, please let me 
 
 ---
 
-Allan:
+**Allan**
 
-I'd like to do a bit more thinking/speccing on this feature before implementing anything.
+Once a mixin is made, is it editable afterwards? And if so, where does that editing happen? Sometimes you'd want the text field to be prefilled, sometimes you'd want to be given the chance to fill it in. The distincting between a boilerplate and a prompt mixin is interesting, something we should think about harder.
 
-It would make sense for a mixin to be some kind of lightweight datatype—a wrapper for all the stuff you'd want to include—but what kind of data does it need to contain? The bare minimum is obvious:
-* A title/description field
-* A help text field (answering 'why does this mixin exist?')
-* The text that the mixin should substitute into the communication.
-* An attached file
-
-But just here there's some complexity, like:
+Other questions:
 * Can the text include HTML? Markdown? Just plain text?
 * Multiple files, or just one file per mixin?
-* Do you define the file at the time you create the mixin, or at the time you include it in the request?
+* Do you define the file at the time you create the mixin, or at the time you include it in the request? Kind of similar to the boilerplate/prompt mixin idea up above.
 
