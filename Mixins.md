@@ -1,4 +1,8 @@
-# Specification
+# Problem
+
+What is the problem mixins are trying to solve?
+
+# Solution
 
 Users should be able to design and save _mixins_ that contain repeatable, boilerplate language.
 
