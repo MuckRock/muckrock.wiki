@@ -9,7 +9,7 @@ For example, if a journalist regularly includes a few paragraphs about their pro
 * Title
 * Description (answering 'why does this mixin exist?')
 * Text (that the mixin should substitute into the communication)
-* An attached file
+* An attached file (optional)
 
 # Conversation
 
