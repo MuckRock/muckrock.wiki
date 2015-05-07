@@ -22,6 +22,13 @@ Possibly have a note on mixins in why they're useful ("this agency always forget
 
 ---
 
+[Allan](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60831405):
+
+1) Does this supersede Shawn's issue? If so, close/delete that one.
+2) This seems like something that should be a Pro-only feature.
+
+---
+
 [Michael](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60836974):
 
 Sorry, I asked Shawn for feedback via email. Lesson learned about backchannel confusion.
