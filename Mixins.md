@@ -1,3 +1,11 @@
+# Specification
+
+Users should be able to design and save _mixins_ that contain repeatable, boilerplate language.
+
+> For example, if a journalist regularly includes a few paragraphs about their professional background, they should be able to save that and then, when on the generate request page, have it be included with a single click.
+
+# Conversation
+
 [Michael](https://github.com/MuckRock/muckrock/issues/62#issuecomment-60836974):
 
 Users should be able to save and design "mix ins" that either supplement or replace wizard language.
