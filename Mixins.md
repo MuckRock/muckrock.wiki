@@ -4,8 +4,6 @@ Users should be able to design and save _mixins_ that contain repeatable, boiler
 
 For example, if a journalist regularly includes a few paragraphs about their professional background, they should be able to save that and then, when on the generate request page, have it be included with a single click.
 
-Any communication created on MuckRock by a user should be a composition of mixins. <-- Too far?
-
 ## Data
 
 * Title
