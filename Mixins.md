@@ -76,3 +76,11 @@ Other questions:
 * Multiple files, or just one file per mixin?
 * Do you define the file at the time you create the mixin, or at the time you include it in the request? Kind of similar to the boilerplate/prompt mixin idea up above.
 
+**Mitch**
+
+Is the file suppose to be a file that is attached to the initial request?
+
+Mike's original proposal is quite extensive.  While being able to add to or override any part of the letter language would be useful, making it too customizable will make it a usability nightmare.  I think starting with something simple and adding to it over time might be best.  Like start with just an extra paragraph after the main request.  These can be per user (credentials) or per agency (this agency always needs to be given special instructions).  Not sure if per jurisdiction is useful.  Having meta data on them (notes, stats) should be fine.
+
+To Allan's question, I'd say plain text only... I don't think we currently support any formatting in requests
+
