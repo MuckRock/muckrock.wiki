@@ -154,12 +154,22 @@ On-site Marketing Tools
 * Bring back utility of sidebars for promoting crowdfunding campaigns, news content, etc.
 * Create areas on home page to promote news content.
 
+Search & Filtering
+==================
+* Merge search and filter interfaces
+* Have search rank more intelligently
+* Have search cover users, agencies, jurisdiction.
+
 Twitter & Site archiving
 ==================
 * Archive and store tweets of gov agencies, officials using politiwhoops
 * Archive and store changes in web pages of government and official web pages.
 * Allow alerts to be set up and data export
 * Figure out pro user benefits? Deleted tweets? Access over more than x months old?
+
+Suggest similar requests
+========================
+* Way to reduce duplicate requests
 
 Mechanical Turk integration
 =====================
@@ -201,3 +211,8 @@ Request Tracking
 
 Caching Experiments & Site Speedup
 =============================
+
+Staff Icons
+===========
+* Something to distinguish staff from non-staff
+* On Q&A, request pages, profile pages, etc.
