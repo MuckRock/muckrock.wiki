@@ -38,14 +38,19 @@ Improve upgrade flow
 * Include embargo button for non-pro users, prompting them to upgrade
 * Make special offer for community users wanting to embargo costing just $20 for first month.
 
-Project Pages
+Improve upgrade flow
+================
+* Include embargo button for non-pro users, prompting them to upgrade
+* Make special offer for community users wanting to embargo costing just $20 for first month.
+
+Question and Answer Improvements
 ==========
-* Save links to external site (archive those links)
-* Include description of project
-* Crowdfunding on project pages
-* Featured requests on project
-* Project overview page that shows all open projects
-* Private and public pages.
+* Include questions in sitemap.
+* Allow users to delete their own questions.
+* Allow admins to delete questions from front end.
+* Allow answers to be posted from same page as question, rather than sending user to new page.
+* Allow private questions?
+
 
 Crowdfunding Enhancements
 ======================
