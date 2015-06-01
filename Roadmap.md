@@ -9,18 +9,18 @@ Prototype
 =======
 * Get task system integrated with app and used by staff.
 
-Basic Request Collaboration
-======================
-* Allow letting specific users view shared embargoed requests
-* Allow letting specific users take action on shared embargoed requests (two level of sharing: view and edit)
-* Way to invite unregistered users to join site (simple email that says ~ Joe would like to share a request with you. Register here, and then let them know when you're ready)
-
 Estimated Completion Date Handling
 ============================
 * Add estimated completion date field.
 * Only follow up every six months unless past estimated completion date.
 * Allow user to set estimated completion date.
 * Include estimated completion date in follow up email.
+
+Basic Request Collaboration
+======================
+* Allow letting specific users view shared embargoed requests
+* Allow letting specific users take action on shared embargoed requests (two level of sharing: view and edit)
+* Way to invite unregistered users to join site (simple email that says ~ Joe would like to share a request with you. Register here, and then let them know when you're ready)
 
 More Tasks
 =========
