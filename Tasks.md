@@ -1,4 +1,4 @@
-# Rendering tasks
+# Rendering
 
 Tasks are rendered as [custom Django template tags][django custom tags].
 This allows for a greater degree of sophistication and control over their appearance and functionality.
