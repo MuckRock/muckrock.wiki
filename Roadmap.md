@@ -1,3 +1,6 @@
+# IMPORTANT: This is in an incredibly draft state. It is non-canon at this point, and feedback is welcome and changes are inevitable.
+
+
 MuckRock exists to tell important stories, hold officials accountable, and to strengthen democracy. Our greatest tools in this are truth and transparency: We operate in the most open way we know how, showing our work and sharing our knowledge because we believe this leads to better results and bigger impact.
 
 An important value underlying this is that MuckRock must be sustainable: Relying heavily on grants too easily perverts our independence and our mission, while going out of business means that we can do nothing for our users. We believe that organic growth — with revenue coming from a broad base of users — best allows us to achieve this goal while retaining our independence.
@@ -12,7 +15,7 @@ This is the current roadmap for MuckRock's development, in rough order or develo
 
 See http://blog.estimote.com/post/119525082855/user-stories-on-steroids-how-estimote-uses-blog on why we're adding narrative to each project.
 
-[Initial Project Pages](https://github.com/MuckRock/muckrock/milestones/Initial%20Project%20Pages)
+Initial Project Pages
 ===============
 __Project pages give readers an easy way to see and support our work__
 *MuckRock's initial project pages are simply a place that can explain projects, allow crowdfunding of them, and see related stories and requests to this project. Everything ideally should be manageable from the front end, although at first projects can only be created by admins. The goal should be more manually tweaking and flexibility over fully built features, and a focus on mobile-first: A user should be able to quickly come to the page, find something to click on, see how to contribute if there's a crowdfunding campaign, and have an easy way to share the page on social media. Ideally projects should support a large hero image (but probably should not be mandatory), a title, a list of contributors, have a (single?) manager, see interesting requests/docs, a way to turn them on or off for public view ability (even non-staff contributors should be able to see private projects)and invite deeper exploration, including calls to action to file on the site.*
@@ -50,7 +53,8 @@ Improved Payment Analytics
 
 Improved Google Analytics Tracking
 ===========================
-
+* Segment out first time purchases, return purchases, pro accounts, crowd funds, first time crowd funds
+ 
 Improve upgrade flow
 ================
 * Include embargo button for non-pro users, prompting them to upgrade
@@ -69,6 +73,10 @@ Question and Answer Improvements
 * Allow answers to be posted from same page as question, rather than sending user to new page.
 * Allow private questions?
 
+Stripe Analytics in Stats
+==================
+* Include various types of stripe data into analytics (breaking out crowdfunding request payments vs. crowdfunding reporting vs. pro vs. community vs request fees vs ?)
+* Load this data retroactively to early days of site
 
 Crowdfunding Enhancements
 ======================
