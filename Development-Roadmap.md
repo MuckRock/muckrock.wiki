@@ -44,6 +44,8 @@ In no particular order...
 # Frontend Pipeline
  - better modularization/organization/structure for JS files, particularly
  - need to gzip and minify static assets (will help site performance post-initial page load)
+  - i thoguth we already minified?
+  - [Django Gzip middleware](https://docs.djangoproject.com/en/1.8/ref/middleware/#module-django.middleware.gzip) - there seems to be security concerns with gzip
 
 # Scripts
   - make a script directory with the following
@@ -62,6 +64,7 @@ In no particular order...
 
 ## Data Security
 @mitch related to this, what's the state of database backups? How is that done, how could it be done better?
+  - we use [heroku pg backup](https://devcenter.heroku.com/articles/pgbackups) - the one thing we that should be done is actually run through restoring from backup so we know how to do it and know it works
 
 # API v2.0
  - an API that doesn't just expose data, but also selectively exposes methods for acting on models in predictable ways
