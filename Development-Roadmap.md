@@ -1,0 +1,57 @@
+# Development Roadmap
+## It's like a road map, but really just a place for us to discuss and plan how we code
+
+Some of these are one time things we should do, but most are ongoing things we can do to help us be productive and manage technical debt
+
+In no particular order...
+
+# Tests
+  - better coverage
+	- better coverage will make it easier to refactor, upgrade django, etc
+        - better infrastructure for running coverage report (run it on codeship and push it live somewhere?)
+  - use factories instead of fxitures
+    - [Facotry Boy](http://factoryboy.readthedocs.org/en/latest/introduction.html)
+  - test views better
+    - [Unit test views](http://tech.novapost.fr/django-unit-test-your-views-en.html)
+  - better optimized for run time
+    - above points help with this
+
+# Libraries
+  - upgrade django whenever we fall behind by 2 versions (ie if we are on 1.5 upgrade once 1.7 is released)
+  - when we upgrade django is probably a good time to upgrade other third party libraries as well
+
+# Settings
+  - settings could be better organized
+    - [Stack overflow: 2 scoops of django recommendation](http://stackoverflow.com/a/15325966)
+      - buying a copy of 2 scoops of django might be a good idea too
+
+# Code Review
+  - we should be reviewing each others code more
+    - i know this is hard with my schedule - maybe use gits code commenting feature more?
+  - be more conservative with pylint disables
+  - remove dead code - have accumulated some cruft over the years
+
+# Optimize site
+  - make site run faster
+  - good profiling/sql monitoring tools, middleware/django debug toolbar
+    - [cProfile Middleware](https://github.com/omarish/django-cprofile-middleware)
+    - [Request History Panel](https://github.com/djsutho/django-debug-toolbar-request-history)
+  - new relic
+     - i find new relic impossible to decipher and it doesn't seem to correlate to anything
+  - have staff report slow pages
+
+# Scripts
+  - make a script directory with the following
+    - script to run pylint (already checked in)
+    - script to generate coverage report
+    - deployment script (i have a fabfile, would need to make it a little more robust, pretty simple)
+    - etc
+
+# Dev Database
+  - i've just been creating data as i go, @allanlasser started a script to help populate the database initially
+  - we could just use a copy of the production database
+    - will help expose performance issues with large amounts of data
+    - makes debugging data specific errors easier as we could easily recreate them locally
+    - this would involve downloading a very large amount of data
+    - [Heroku Export PG](https://devcenter.heroku.com/articles/heroku-postgres-import-export)
+
