@@ -39,6 +39,7 @@ In no particular order...
   - new relic
      - i find new relic impossible to decipher and it doesn't seem to correlate to anything
   - have staff report slow pages
+  - run [page speed](https://developers.google.com/speed/pagespeed/) and [yslow](http://www.yslow.org) and other similar tools
 
 # Scripts
   - make a script directory with the following
