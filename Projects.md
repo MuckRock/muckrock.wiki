@@ -62,5 +62,8 @@ Prompted actions include suggesting requests to file.
 
 # Goals
 
-* Increased revenue
-* Increased traffic
+* Increased traffic through audience sharing of projects
+* Increased revenue through audience contributions to projects
+* Increased site activity through prompted actions
+
+**How are we measuring these goals? How are measuring success and failure?**
