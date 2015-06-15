@@ -15,7 +15,7 @@ This is the current roadmap for MuckRock's development, in rough order or develo
 
 See http://blog.estimote.com/post/119525082855/user-stories-on-steroids-how-estimote-uses-blog on why we're adding narrative to each project.
 
-Initial Project Pages
+[Initial Project Pages](https://github.com/MuckRock/muckrock/wiki/Projects)
 ===============
 __Project pages give readers an easy way to see and support our work__
 *MuckRock's initial project pages are simply a place that can explain projects, allow crowdfunding of them, and see related stories and requests to this project. Everything ideally should be manageable from the front end, although at first projects can only be created by admins. The goal should be more manually tweaking and flexibility over fully built features, and a focus on mobile-first: A user should be able to quickly come to the page, find something to click on, see how to contribute if there's a crowdfunding campaign, and have an easy way to share the page on social media. Ideally projects should support a large hero image (but probably should not be mandatory), a title, a list of contributors, have a (single?) manager, see interesting requests/docs, a way to turn them on or off for public view ability (even non-staff contributors should be able to see private projects)and invite deeper exploration, including calls to action to file on the site.*
