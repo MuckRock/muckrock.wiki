@@ -27,6 +27,8 @@ Specific information should include links to individual articles and requests.
 Projects should be designed and built for mobile first.
 
 Projects should be composed with an understanding towards how it will appear on social media when shared.
+When creating a new project, it should be made obvious how the general information for that project will be condensed and distributed socially.
+This can also be used as a way to encourage the project creator to provide a clear, concise, and complete set of information early on in the process (including a high-resolution primary ("hero") image, a title that is tweet-length, and a small set of relevant keywords/hashtags).
 
 Projects should be flexible when it comes to organzing and presenting general and specific information.
 
