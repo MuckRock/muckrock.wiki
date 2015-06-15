@@ -9,6 +9,7 @@ In no particular order...
   - better coverage
 	- better coverage will make it easier to refactor, upgrade django, etc
         - better infrastructure for running coverage report (run it on codeship and push it live somewhere?)
+        - [coveralls](https://coveralls.io/) is another option for running coverage reports
   - use factories instead of fxitures
     - [Facotry Boy](http://factoryboy.readthedocs.org/en/latest/introduction.html)
   - test views better
