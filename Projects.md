@@ -1,0 +1,66 @@
+# Problem
+
+Currently, we have no way to explain or present the issues, themes, and goals that unify our work.
+MuckRock publishes articles and shares links to request pages.
+But much of our work goes beyond individual articles or requests.
+Our work confronts issues and problems of national importance and scope.
+Our work also dives deep into specific incidents and examples to better understand a complicated, multifaceted problems.
+By providing a more abstract overview of the totality of the work, we can better present the abstract goals, questions, and principles that drive our work and make it unique.
+
+We are also missing a way to focus attention and support onto these research areas.
+When readers share a link to an article or a request, it is often missing the context that informs its reading.
+When a crowdfund is started for a request, it helps support that individual request but has a minimal impact on the wider success of the project.
+If readers want to participate by filing requests that focus that investigation on an overlooked location or problem, they do so on their own without direction or a clear way to make that contribution known.
+By widening the scope of features that already exist, we can direct reader attention and support in more productive and beneficial ways.
+
+# Solution
+
+Projects are a way to quickly introduce our audience to the topics and issues we cover and then provide them avenues for deeper, sustained involvement with our work on those topics.
+
+## Presentation
+
+Projects should contain a mixture of general and specific information.
+General information should include the project's name, its goal or area of focus (including _why_ that goal or area of focus is worth investigating), and content that sets the tone for the investigation.
+Tone-setting content includes images, maps, charts, and voiced writing; this will give the reader a sense of what to expect from the specific information.
+Specific information should include links to individual articles and requests.
+
+Projects should be designed and built for mobile first.
+
+Projects should be composed with an understanding towards how it will appear on social media when shared.
+
+Projects should be flexible when it comes to organzing and presenting general and specific information.
+
+Projects should be public by default with the option to become private.
+When a project is private, it is visible to only its contributors.
+
+## Involvement
+
+### Sharing
+
+Projects should help readers to synthesize and communicate the motivations and information contained within.
+Raising awareness and building audience around projects depends on easy and straightforward sharing.
+Projects cover wide, sometimes abstract areas of investigation.
+We have already gone through the process of distilling and focusing this information, so we should present those problems as "solved" to the reader.
+
+### Crowdfunding
+
+Projects should make it easy and obvious for readers to provide financial support.
+Projects may need the support of a committed audience, either to get started or to continue in the face of unforseen obstacles.
+Moreover, financial contributions are the easiest way for the reader to assist projects that require a high amount of time and attention.
+We already have a module to receive crowdfund contributions on requests, so this should be adapted for use by projects.
+
+**Is there anything particular or unique that crowdfunding a project entails?**
+
+### Prompted Actions
+
+Projects should make it easy and obvious for readers who are also MuckRock users to provide additional support.
+Some readers may be more willing to contribute their time and energy than their money.
+Projects should help to ensure that their contributions are meaningful, productive, and focused.
+Prompted actions include suggesting requests to file.
+
+**Any other actions to prompt?**
+
+# Goals
+
+* Increased revenue
+* Increased traffic
