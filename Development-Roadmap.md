@@ -56,7 +56,7 @@ In no particular order...
   - i thought we already minified? (we compress the files on codeship before deploy)
   - [Django Gzip middleware](https://docs.djangoproject.com/en/1.8/ref/middleware/#module-django.middleware.gzip) - there seems to be security concerns with gzip
     - [potential patch for BREACH exploit](https://github.com/wnyc/breach_buster) - not sure about actual effectiveness, I'll need to study the exploit
-  - we also already gzip in nginx (see nginx config).  i am not sure exactly how this relates to the security concerns above.  but gziping in nginx should be better performance than in middleware and also gzips static content not touched by middleware
+  - we also already gzip in nginx (see nginx config).  i think we should turn it off though [https://www.djangoproject.com/weblog/2013/aug/06/breach-and-django/], but gziping in nginx should be better performance than in middleware and also gzips static content not touched by middleware
 
 # Scripts
   - make a script directory with the following
