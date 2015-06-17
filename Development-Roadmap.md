@@ -53,9 +53,10 @@ In no particular order...
 # Frontend Pipeline
  - better modularization/organization/structure for JS files, particularly
  - need to gzip and minify static assets (will help site performance post-initial page load)
-  - i thoguth we already minified?
+  - i thought we already minified? (we compress the files on codeship before deploy)
   - [Django Gzip middleware](https://docs.djangoproject.com/en/1.8/ref/middleware/#module-django.middleware.gzip) - there seems to be security concerns with gzip
     - [potential patch for BREACH exploit](https://github.com/wnyc/breach_buster) - not sure about actual effectiveness, I'll need to study the exploit
+  - we also already gzip in nginx (see nginx config).  i am not sure exactly how this relates to the security concerns above.  but gziping in nginx should be better performance than in middleware and also gzips static content not touched by middleware
 
 # Scripts
   - make a script directory with the following
