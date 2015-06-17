@@ -55,6 +55,18 @@ We already have a module to receive crowdfund contributions on requests, so this
 
 **Is there anything particular or unique that crowdfunding a project entails?**
 
+__Not too much, although I think we should bump up crowdfunding fee to 15%, inclusive of Stripe fees, for both projects as well as request crowdfunds. We also will want funding integrated pretty quickly with updated emails, so that if you fund a project it's a very nice experience to start getting notifications for it in email.
+ 
+I believe over time we consider experimenting with:
+
+* Recurring payments
+* Payments for perks
+* Payments to read supporter-only updates
+* Breaking out what funding goes to support, a la humble bundle
+* Integration with Stripe connect so we don't have to worry about complexities of managing payments for users who have funded projects. https://stripe.com/connect
+
+None of that is high priority as long as there is a fair amount of flexibility in the presentation.
+
 ### Prompted Actions
 
 Projects should make it easy and obvious for readers who are also MuckRock users to provide additional support.
@@ -64,6 +76,13 @@ Prompted actions include suggesting requests to file.
 
 **Any other actions to prompt?**
 
+* Share on facebook/twitter
+* Tip box?
+* Subscribe for updates, which are sent on schedule with instant/daily/weekly based on how you're receiving request updates?
+* Ask to join?
+
+I think these should be kept fairly minimal at first, but eventually maybe asking users to do tasks drawn from task system, etc. seems viable.
+
 # Goals
 
 * Increased traffic through audience sharing of projects
@@ -71,6 +90,8 @@ Prompted actions include suggesting requests to file.
 * Increased site activity through prompted actions
 
 **How are we measuring these goals? How are measuring success and failure?**
+
+I'm hesitant to put specific numbers on a project that's this infant, but I look at them as a critical part to hitting our overall growth goals of 8% month-over-month, and we measure all of those areas very critically. I don't think we expect any immediate site activity on prompted actions, unless I misunderstand, but I expect that over the first four months we'll see project pages become a meaningful part of that growth on both ends. I think one open question will be how to drive traffic to these pages, a question which we'll delay on the technical side until we see how they perform with promotion in news articles and on social media. - MM
 
 # Previous Project Pages
 
