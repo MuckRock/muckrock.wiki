@@ -69,3 +69,12 @@ Prompted actions include suggesting requests to file.
 * Increased site activity through prompted actions
 
 **How are we measuring these goals? How are measuring success and failure?**
+
+# Previous Project Pages
+
+* [Project SpyLighter: Shining a light on spies](https://www.muckrock.com/projects/spylighter/)
+* [Troubling Practices](https://www.muckrock.com/projects/troublingpractices/)
+* [Dog Census](https://www.muckrock.com/projects/dog-census/)
+* [Drone Census 2013](https://www.muckrock.com/projects/drone-census-2013/)
+* [Drone Census](https://www.muckrock.com/drone-census/)
+* [Drone Census 2012](https://www.muckrock.com/drone-census-2012/)
