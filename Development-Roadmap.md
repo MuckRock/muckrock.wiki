@@ -17,6 +17,12 @@ In no particular order...
   - better optimized for run time
     - above points help with this
 
+# QA
+  - We should be checking Sentry regularly and fixing all issues there (Have some sort of formal process for this?)
+    - Fixable issues that don't cause much problems should still be fixed ASAP to not hide real bugs
+    - Intermittent errors (temporary network problems, etc) should just be cleared to not hide real problems
+    - Confusing bugs should be studied and figured out - sometimes very odd things would be in here periodically, and upon closer inspection ended up being important things to fix
+
 # Libraries
   - upgrade django whenever we fall behind by 2 versions (ie if we are on 1.5 upgrade once 1.7 is released)
   - when we upgrade django is probably a good time to upgrade other third party libraries as well
