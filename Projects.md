@@ -24,6 +24,8 @@ General information should include the project's name, its goal or area of focus
 Tone-setting content includes images, maps, charts, and voiced writing; this will give the reader a sense of what to expect from the specific information.
 Specific information should include links to individual articles and requests.
 
+**I think, and this is less critical, that projects should also show information about scope. What is the geographical focus of this project? Is it limited to one state, a region, or all across America? When did it start, when will it end, when was it last updated? And more critically, who is in charge, and who else is involved? These can be put aside at first, but should plan to be addressed over time. -- Michael**
+
 Projects should be designed and built for mobile first.
 
 Projects should be composed with an understanding towards how it will appear on social media when shared.
