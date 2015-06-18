@@ -24,7 +24,9 @@ General information should include the project's name, its goal or area of focus
 Tone-setting content includes images, maps, charts, and voiced writing; this will give the reader a sense of what to expect from the specific information.
 Specific information should include links to individual articles and requests.
 
-**I think, and this is less critical, that projects should also show information about scope. What is the geographical focus of this project? Is it limited to one state, a region, or all across America? When did it start, when will it end, when was it last updated? And more critically, who is in charge, and who else is involved? These can be put aside at first, but should plan to be addressed over time. -- Michael**
+> I think, and this is less critical, that projects should also show information about scope. What is the geographical focus of this project? Is it limited to one state, a region, or all across America? When did it start, when will it end, when was it last updated? And more critically, who is in charge, and who else is involved? These can be put aside at first, but should plan to be addressed over time. — Michael
+- - -
+> This information can probably be extrapolated from the information accumulated within a project. For scope, you can examine the jurisdiction of the requests. For dates, look again at the request (once we add the estimation completion date tracking function, we can also predict when new info will come into the project). — Allan
 
 Projects should be designed and built for mobile first.
 
@@ -36,6 +38,8 @@ Projects should be flexible when it comes to organzing and presenting general an
 
 Projects should be public by default with the option to become private.
 When a project is private, it is visible to only its contributors.
+
+**What should the rules be around _deleting_ a project, especially a project with more than one contributor?**
 
 ## Involvement
 
