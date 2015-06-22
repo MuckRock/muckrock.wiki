@@ -156,6 +156,9 @@ Built-in Dashboard
 ==============
 * Lives right on site.
 * Still not sold on this.
+* This could be an evolution of the current statistics application. In addition to serializing our statistics through the API, we could add a page of data vizualization on top of it.
+    * If we're feeling particularly ambitious, we could reimplement the statistics system to operate in real time.
+    * We could also consider adding features like triggered notifications or tasks. For example, staff get an email when processing crosses a threshold value.
 
 Allow non-admins to use task system
 ============================
