@@ -34,7 +34,7 @@ In no particular order...
 # Settings
   - settings could be better organized
     - [Stack overflow: 2 scoops of django recommendation](http://stackoverflow.com/a/15325966)
-      - buying a copy of 2 scoops of django might be a good idea too
+      - buying a copy of 2 scoops of django might be a good idea too (Update: purchased!)
 
 # Code Review
   - we should be reviewing each others code more
