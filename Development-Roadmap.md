@@ -10,8 +10,12 @@ In no particular order...
 	- better coverage will make it easier to refactor, upgrade django, etc
         - better infrastructure for running coverage report (run it on codeship and push it live somewhere?)
         - [coveralls](https://coveralls.io/) is another option for running coverage reports
-  - use factories instead of fxitures
-    - [Facotry Boy](http://factoryboy.readthedocs.org/en/latest/introduction.html)
+  - use factories instead of fixtures
+    - [Factory Boy](http://factoryboy.readthedocs.org/en/latest/introduction.html)
+  - isolate tests
+    - In addition to using factories, refactor all tests to isolate them.
+    - This will lead to improvements in the design and structure of our data.
+    - For more, see this post by [Gary Bernhardt](https://www.destroyallsoftware.com/blog/2014/test-isolation-is-about-avoiding-mocks)
   - test views better
     - [Unit test views](http://tech.novapost.fr/django-unit-test-your-views-en.html)
   - better optimized for run time
