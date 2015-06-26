@@ -96,3 +96,7 @@ In no particular order...
 # Admin
   - use a responsive theme?
   - use [grappelli](http://grappelliproject.com/)?
+
+# Documentation
+  - We basically have zero documentation of our code base
+  - Having more than zero would be ideal
