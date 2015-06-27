@@ -100,3 +100,6 @@ In no particular order...
 # Documentation
   - We basically have zero documentation of our code base
   - Having more than zero would be ideal
+
+# Modulerize
+  - Try to piece off functionality and open source if possible, ie NestedInlines
