@@ -43,6 +43,7 @@ In no particular order...
   - we should be reviewing each others code more
     - i know this is hard with my schedule - maybe use gits code commenting feature more?
   - be more conservative with pylint disables
+    - -go through and change old style id # disables to new style name disables so its easy to see whats being disabled-
     - see if any of them can be removed 
   - remove dead code - have accumulated some cruft over the years
 
