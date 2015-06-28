@@ -20,6 +20,7 @@ In no particular order...
     - [Unit test views](http://tech.novapost.fr/django-unit-test-your-views-en.html)
   - better optimized for run time
     - above points help with this
+    - [Django slow tests](https://github.com/realpython/django-slow-tests)
   - new versions of django have a built-in check command for settings, we could run this on codeship
   - we should probably actually test the provisioning of VMs some how
 
