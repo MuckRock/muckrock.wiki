@@ -87,6 +87,8 @@ Prompted actions include suggesting requests to file.
 
 I think these should be kept fairly minimal at first, but eventually maybe asking users to do tasks drawn from task system, etc. seems viable.
 
+Tip box is a feature that was requested for the news side as well—would be fairly straightforward as an embeddable widget. — Allan
+
 # Goals
 
 * Increased traffic through audience sharing of projects
