@@ -64,6 +64,7 @@ In no particular order...
   - [Django Gzip middleware](https://docs.djangoproject.com/en/1.8/ref/middleware/#module-django.middleware.gzip) - there seems to be security concerns with gzip
     - [potential patch for BREACH exploit](https://github.com/wnyc/breach_buster) - not sure about actual effectiveness, I'll need to study the exploit
   - we also already gzip in nginx (see nginx config).  i think we should turn it off though [https://www.djangoproject.com/weblog/2013/aug/06/breach-and-django/], but gziping in nginx should be better performance than in middleware and also gzips static content not touched by middleware
+    - Ok, so if I understand the problem correctly it is that by gzipping the initial response that serves the `index.html` we expose information contained by the response's cookies (like CSRFToken). But examining the responses for the CSS/JS which are requested and loaded after the initial response, those responses don't contain any cookies. gzipping our HTTP in nginx is probably certainly a security risk. But I don't see why we wouldn't gzip our static frontend assets once as part of the production build pipeline rather than doing it through nginx.
 
 # Scripts
   - make a script directory with the following
