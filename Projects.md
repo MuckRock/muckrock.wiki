@@ -57,6 +57,9 @@ Projects may need the support of a committed audience, either to get started or 
 Moreover, financial contributions are the easiest way for the reader to assist projects that require a high amount of time and attention.
 We already have a module to receive crowdfund contributions on requests, so this should be adapted for use by projects.
 
+Projects should be able to have more than one crowdfund.
+When they expire or complete, crowdfunds should create a `CrowdfundTask`.
+
 **Is there anything particular or unique that crowdfunding a project entails?**
 
 __Not too much, although I think we should bump up crowdfunding fee to 15%, inclusive of Stripe fees, for both projects as well as request crowdfunds. We also will want funding integrated pretty quickly with updated emails, so that if you fund a project it's a very nice experience to start getting notifications for it in email.
