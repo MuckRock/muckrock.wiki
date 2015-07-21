@@ -23,6 +23,7 @@ In no particular order...
     - [Django slow tests](https://github.com/realpython/django-slow-tests)
   - new versions of django have a built-in check command for settings, we could run this on codeship
   - we should probably actually test the provisioning of VMs some how
+  - add tests for 3rd party app generated pages (api, api doc, robots, sitemap, etc)
 
 # QA
   - We should be checking Sentry regularly and fixing all issues there (Have some sort of formal process for this?)
