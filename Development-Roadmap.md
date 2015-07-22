@@ -91,8 +91,8 @@ In no particular order...
  - should really, really avoid directly maniuplating data on models
  - useful for writing more powerful frontend code more quickly, and also adjacent non-website software (Whitewash, etc.)
 
-# `muckrock` API wrapper library
- - in connection with redesigned API, a wrapper library so someone can do `pip install muckrock` and have access to some common data and operate on it from within their application
+# `muckrock` SDK
+ - in connection with redesigned API, a SDK so someone can do `pip install muckrock` and have access to some common data and operate on it from within their application
  - basically take the current `api-examples` repo and make it useful
  - in the spirit of the Stripe library we use in our own app, where the library constructs and performs all the API calls for you in a way that's language-native
 
