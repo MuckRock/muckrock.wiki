@@ -9,8 +9,7 @@ Body: A letter stating that a fix is required, requiring either proof of death o
 
 Code: ACK
 Title: Acknowledgement Letter
-Body: An acknowledgement letter, stating the request is being processed.
-Note: to add a tracking, reference or case number to a request, add the following code the status acronyms above: “ID#_________” , e.g. 3-8-13 mr2456 ACK ID#234-FOIA-R. You only need to do this once per request. 
+Body: An acknowledgement letter, stating the request is being processed. 
 
 Code: NRD
 Title: No Responsive Documents
