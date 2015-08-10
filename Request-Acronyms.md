@@ -1,101 +1,105 @@
 Acronym Lexicon
+---
 
-Code: MAN
-Special: Flag for manual review by administrator in a special queue, do not post on site yet
+* `ACK` Acknowledgement Letter 
+* `APP-A` Appeal Successful
+* `APP-ACK` Appeal Acknowledgement
+* `APP-R` Appeal Rejected
+* `FEE` Payment Required
+* `FEE$20.00` Payment Required
+* `FEE-A` Fee Waiver Accepted
+* `FEE-R` Fee Waiver Rejected
+* `FIX` Fix Required
+* `FIX-D` Fix Required, Specify Date Range
+* `FIX-F` Fix Required, Fee Willingness
+* `FIX-I` Fix Required, Identification
+* `FIX-V` Fix Required, Too Vague or Burdensome
+* `FWD` Request Forwarded
+* `INT` Interim Response
+* `INT-D` Interim Response, Delayed
+* `MAN`
+* `NRD` No Responsive Documents 
+* `REJ-E` Request Rejected, Exemption
+* `REJ-G` Request Rejected, Glomar Response
+* `REJ-V` Request Rejected, Too Vague or Burdensome
+* `RES` Responsive Documents
+* `RES-C` Cover Letter 
+* `RES-P` Partially Responsive Documents
 
-Code: FIX-I
-Title: Fix Required
-Body: A letter stating that a fix is required, requiring either proof of death or a certificate of authorization from the subject of the request in question.
+**Note** To add a tracking, reference or case number to a request, add the following code the status acronyms above: “ID#_________” , e.g. `3-8-13 mr2456 ACK ID#234-FOIA-R`. You only need to do this once per request.
 
-Code: ACK
-Title: Acknowledgement Letter
-Body: An acknowledgement letter, stating the request is being processed. 
+---
 
-Code: NRD
-Title: No Responsive Documents
-Body: A no responsive documents response.
+# `ACK` Acknowledgement Letter 
+An acknowledgement letter, stating the request is being processed. 
 
-Code: RES-C
-Title: Cover Letter
-Body: A cover letter granting the request and outlining any exempted materials, if any.
-Note: to add a tracking, reference or case number to a request, add the following code the status acronyms above: “ID#_________” , e.g. 3-8-13 mr2456 ACK ID#234-FOIA-R. You only need to do this once per request. 
+# `APP-A` Appeal Successful
+A letter stating that the request appeal has been successful.
 
-Code: RES
-Title: Responsive Documents
-Body: A copy of documents responsive to the request.
+# `APP-ACK` Appeal Acknowledgement
+A letter stating that the request appeal has been received and is being processed.
 
-Code: RES-P
-Title: Partially responsive Documents
-Body: A copy of documents responsive to the request, with additional release pending.
+# `APP-R` Appeal Rejected
+A letter stating that the request appeal has been rejected.
 
-Code: FEE-R
-Title: Fee Waiver Rejected
-Body: A letter stating the request for reduced or waived fees has been rejected.
+# `FEE` Payment Required
+A letter stating the requester must agree to or prepay assessed or estimated fees in order for the agency to continue processing the request.
 
-Code: FEE-A
-Title: Fee Waiver Accepted
-Body: A letter stating the request for reduced or waived fees has been accepted.
+# `FEE$20.00` Payment Required
+A letter stating the requester must agree to or prepay assessed or estimated fees in order for the agency to continue processing the request.
 
-Code: FEE
-Title: Payment Required
-Body: A letter stating the requester must agree to or prepay assessed or estimated fees in order for the agency to continue processing the request.
+**Note** Updates the fee attached to that request.
 
-Code: FEE$20.00
-Title: Payment Required
-Body: A letter stating the requester must agree to or prepay assessed or estimated fees in order for the agency to continue processing the request.
-Note: Updates the fee attached to that request.
+# `FEE-A` Fee Waiver Accepted
+A letter stating the request for reduced or waived fees has been accepted.
 
-Code: REJ-V
-Title: Request Rejected
-Body: The request has been rejected as being too vague, burdensome or otherwise unprocessable.
+# `FEE-R` Fee Waiver Rejected
+A letter stating the request for reduced or waived fees has been rejected.
 
-Code: REJ-G
-Title: Glomar Response
-Body: The request has been rejected, with the agency stating that it can neither confirm nor deny the existence of the requested documents.
+# `FIX` Fix Required
+A fix is required to perfect the request. (General)
 
-Code: REJ-E
-Title: Requested Rejected -- Exemption
-Body: The request has been rejected, with the agency stating that the information or document(s) requested is exempt from disclosure. 
+# `FIX-D` Fix Required, Specify Date Range
+A fix is required to perfect the request. The agency has asked the requester to specify a date range for the requested materials.
 
-Code: FIX
-Title: Fix Required
-Body: A fix is required to perfect the request. (General)
+# `FIX-F` Fix Required, Fee Willingness
+A fix is required to perfect the request. The agency has asked the requester to verify their willingess to pay a fee.
 
-Code: FIX-D
-Title: Fix Required
-Body: A fix is required to perfect the request. The agency has asked the requester to specify a date range for the requested materials.
+# `FIX-I` Fix Required, Identification
+A letter stating that a fix is required, requiring either proof of death or a certificate of authorization from the subject of the request in question.
 
-Code: FIX-F
-Title: Fix Required
-Body: A fix is required to perfect the request. The agency has asked the requester to verify their willingess to pay a fee.
+# `FIX-V` Fix Required, Too Vague or Burdensome
+A fix is required to perfect the request. The request has been rejected as being too vague, burdensome or otherwise unprocessable.
 
-Code: FIX-V
-Title: Fix Required
-Body: A fix is required to perfect the request. The request has been rejected as being too vague, burdensome or otherwise unprocessable.
+# `FWD` Request Forwarded
+The request has been forwarded from one agency to another agency or department for further review or follow up.
 
-Code: FWD
-Title: Request Forwarded
-Body: The request has been forwarded from one agency to another agency or department for further review or follow up.
+# `INT` Interim Response
+An interim response, stating the request is being processed.
 
-Code: INT
-Title: Interim Response
-Body: An interim response, stating the request is being processed.
+# `INT-D` Interim Response, Delayed
+An interim response, stating the request has been delayed
 
-Code: INT-D
-Title: Interim Response
-Body: An interim response, stating the request has been delayed
+# `MAN`
+Flag for manual review by administrator in a special queue, do not post on site yet
 
-Code: APP-ACK
-Title: Appeal Acknowledgement
-Body: A letter stating that the request appeal has been received and is being processed.
+# `NRD` No Responsive Documents 
+A no responsive documents response.
 
-Code: APP-R
-Title: Appeal Rejected
-Body: A letter stating that the request appeal has been rejected.
+# `REJ-E` Request Rejected, Exemption
+The request has been rejected, with the agency stating that the information or document(s) requested is exempt from disclosure. 
 
-Code: APP-A
-Title: Appeal Successful
-Body: A letter stating that the request appeal has been successful.
+# `REJ-G` Request Rejected, Glomar Response
+The request has been rejected, with the agency stating that it can neither confirm nor deny the existence of the requested documents.
 
-Note: to add a tracking, reference or case number to a request, add the following code after one of the acronyms above: “ID#_________” , e.g. 3-8-13 mr2456 RES-C ID#234-FOIA-R
-Daily Prefect
+# `REJ-V` Request Rejected, Too Vague or Burdensome
+The request has been rejected as being too vague, burdensome or otherwise unprocessable.
+
+# `RES` Responsive Documents
+A copy of documents responsive to the request.
+
+# `RES-C` Cover Letter 
+A cover letter granting the request and outlining any exempted materials, if any.
+
+# `RES-P` Partially Responsive Documents
+A copy of documents responsive to the request, with additional release pending.
