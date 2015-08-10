@@ -1,6 +1,5 @@
 Acronym Lexicon
 
-
 Code: MAN
 Special: Flag for manual review by administrator in a special queue, do not post on site yet
 
@@ -12,15 +11,6 @@ Code: ACK
 Title: Acknowledgement Letter
 Body: An acknowledgement letter, stating the request is being processed.
 Note: to add a tracking, reference or case number to a request, add the following code the status acronyms above: “ID#_________” , e.g. 3-8-13 mr2456 ACK ID#234-FOIA-R. You only need to do this once per request. 
-
-Code: PRO
-Title: Request Processing
-Body: A letter stating that the request is still being processed.
-
-Code: PRO-F
-Title: Fee Waiver Rejected
-Body: A letter stating that a request for a fee waiver has been rejected. The agency is still processing the request, and no payment is due at this time.
-
 
 Code: NRD
 Title: No Responsive Documents
