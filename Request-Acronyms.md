@@ -1,30 +1,30 @@
 Acronym Lexicon
 ---
 
-* `ACK` Acknowledgement Letter 
-* `APP-A` Appeal Successful
-* `APP-ACK` Appeal Acknowledgement
-* `APP-R` Appeal Rejected
-* `FEE` Payment Required
-* `FEE$20.00` Payment Required
-* `FEE-A` Fee Waiver Accepted
-* `FEE-R` Fee Waiver Rejected
-* `FIX` Fix Required
-* `FIX-D` Fix Required, Specify Date Range
-* `FIX-F` Fix Required, Fee Willingness
-* `FIX-I` Fix Required, Identification
-* `FIX-V` Fix Required, Too Vague or Burdensome
-* `FWD` Request Forwarded
-* `INT` Interim Response
-* `INT-D` Interim Response, Delayed
-* `MAN`
-* `NRD` No Responsive Documents 
-* `REJ-E` Request Rejected, Exemption
-* `REJ-G` Request Rejected, Glomar Response
-* `REJ-V` Request Rejected, Too Vague or Burdensome
-* `RES` Responsive Documents
-* `RES-C` Cover Letter 
-* `RES-P` Partially Responsive Documents
+* [`ACK` Acknowledgement Letter](#ack-acknowledgement-letter)
+* [`APP-A` Appeal Successful](#app-a-appeal-successful)
+* [`APP-ACK` Appeal Acknowledgement](#app-ack-appeal-acknowledgement)
+* [`APP-R` Appeal Rejected](#app-r-appeal-rejected)
+* [`FEE` Payment Required](#fee-payment-required)
+* [`FEE$20.00` Payment Required](#fee2000-payment-required)
+* [`FEE-A` Fee Waiver Accepted](#fee-a-fee-waiver-accepted)
+* [`FEE-R` Fee Waiver Rejected](#fee-r-fee-waiver-rejected)
+* [`FIX` Fix Required](#fix-fix-required)
+* [`FIX-D` Fix Required, Specify Date Range](#fix-d-fix-required-specify-date-range)
+* [`FIX-F` Fix Required, Fee Willingness](#fix-f-fix-required-fee-willingness)
+* [`FIX-I` Fix Required, Identification](#fix-i-fix-required-identification)
+* [`FIX-V` Fix Required, Too Vague or Burdensome](#fix-v-fix-required-too-vague-or-burdensome)
+* [`FWD` Request Forwarded](#fwd-request-forwarded)
+* [`INT` Interim Response](#int-interim-response)
+* [`INT-D` Interim Response, Delayed](#int-d-interim-response-delayed)
+* [`MAN`](#man)
+* [`NRD` No Responsive Documents](#nrd-no-responsive-documents)
+* [`REJ-E` Request Rejected, Exemption](#rej-e-request-rejected-exemption)
+* [`REJ-G` Request Rejected, Glomar Response](#rej-g-request-rejected-glomar-response)
+* [`REJ-V` Request Rejected, Too Vague or Burdensome](#rej-v-request-rejected-too-vague-or-burdensome)
+* [`RES` Responsive Documents](#res-responsive-documents)
+* [`RES-C` Cover Letter](#res-c-cover-letter)
+* [`RES-P` Partially Responsive Documents](#res-p-partially-responsive-documents)
 
 **Note** To add a tracking, reference or case number to a request, add the following code the status acronyms above: “ID#_________” , e.g. `3-8-13 mr2456 ACK ID#234-FOIA-R`. You only need to do this once per request.
 
