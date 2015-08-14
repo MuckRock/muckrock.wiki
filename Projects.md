@@ -110,3 +110,11 @@ I'm hesitant to put specific numbers on a project that's this infant, but I look
 * [Drone Census 2013](https://www.muckrock.com/projects/drone-census-2013/)
 * [Drone Census](https://www.muckrock.com/drone-census/)
 * [Drone Census 2012](https://www.muckrock.com/drone-census-2012/)
+
+# Other journalism project pages/crowdfunding pages
+
+* [Techdirt on Beacon](https://www.beaconreader.com/projects/the-net-neutrality-battle)
+* [The Island of Widows on Kickstarter](https://www.kickstarter.com/projects/83367133/the-island-of-widows/description) was very simple but effective
+* [OUR ENVIRONMENTAL FUTURE on Beacon](https://www.beaconreader.com/projects/climate-confidential)
+* [Flawed Justice: Village Arbitration in Bangladesh](https://www.kickstarter.com/projects/crabtree/flawed-justice-village-arbitration-in-bangladesh/description)
+* [99% invisible](https://www.kickstarter.com/projects/1748303376/99-invisible-season-3/description) one of most successful projects
