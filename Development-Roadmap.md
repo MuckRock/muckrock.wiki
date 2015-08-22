@@ -112,3 +112,4 @@ In no particular order...
 # Restructure Project
   - It'd be nice if Vagrantfile could live at project root so `vagrant` can be called from anywhere in the project.
   - [Two Scoops recommends](https://github.com/twoscoops/django-twoscoops-project) nesting the django project directory within a larger 'repo' directory that contains things like requirements and readmes.
+    - I believe we already do this
