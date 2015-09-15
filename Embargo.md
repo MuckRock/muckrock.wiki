@@ -23,6 +23,7 @@ The embargo should be removable by editors of the request.
 Any user should be allowed to remove an embargo, even if they cannot apply one.
 Users who cannot set permanent embargoes shouldn't be able to.
 
+Every day at 00:00 (midnight), a task will be run that removes expired embargoes.
 Any requests with an embargo date **before today** should be unembargoed.
 Only after the embargo expiration date passes should the embargo expire.
 An embargo without an expiration date should not expire.
