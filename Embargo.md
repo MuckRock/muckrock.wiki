@@ -12,9 +12,9 @@ Staff and organization members should have permission apply a **permanent embarg
 A request with a permanent embargo should stay embargoed indefinitely.
 
 The default and maximum duration for an embargo is **30 days**.
-End status where an embargo expiration date are required are 'rejected', 'no_docs', 'done', 'partial', and 'abandoned'.
+End status where an embargo expiration date are required are `rejected`, `no_docs`, `done`, `partial`, and `abandoned`.
 If the request status is changed to an end status and it is embargoed, set the embargo expiration date to its default duration.
-If the request is then changed to a different end status (e.g. from 'partial' to 'done'), the existing expiration date should not be changed.
+If the request is then changed to a different end status (e.g. from `partial` to `done`), the existing expiration date should not be changed.
 The embargo date should be removed if the request is changed to a non-end status.
 
 ## Removing an embargo
