@@ -1,10 +1,34 @@
-# Tasks in Templates
+# Completing Tasks
+
+## Orphan
+
+## Snail Mail
+
+## Rejected Email
+
+## Stale Agency
+
+## Flagged
+
+## New Agency
+
+## Response
+
+## Payment
+
+## Crowdfund
+
+## Multi-Request
+
+## Status Change
+
+# Implementing Tasks
+
+## Rendering tasks
 
 Tasks are rendered as [custom Django template tags][django custom tags].
 This allows for a greater degree of sophistication and control over their appearance and functionality.
 It has the added benefit of making them simple, modular, and decoupled from any Django view logic.
-
-## Rendering a new task
 
 In most cases, the easiest place to start when rendering a new task is writing the HTML.
 Templates for individual tasks are found in `muckrock/templates/task`.
