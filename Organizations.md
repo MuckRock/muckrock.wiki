@@ -27,6 +27,7 @@ Members may only be added and removed from an active organization.
 The minimum number of members is 0.
 The maximum number of members is the number of purchased members seats.
 Members may also be pro users.
+A member may only belong to a single organization at a time.
 
 ## Owners
 
