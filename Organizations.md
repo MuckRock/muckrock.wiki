@@ -1,5 +1,3 @@
-# Organizations
-
 Organizations are a way for small teams and newsrooms to collaborate and tap into a shared pool of MuckRock requests.
 
 ## Member Seats
