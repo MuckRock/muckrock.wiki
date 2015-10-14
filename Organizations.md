@@ -81,3 +81,4 @@ The quantity of the subscription is then updated based on the new monthly price.
 
 When a subscription is cancelled, the organization is returned to an inactive state.
 The cancellation page provides a confirmation dialog, but no other input is needed.
+The owner will be prompted to reactivate the organization when revisiting it later.
