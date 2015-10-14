@@ -27,7 +27,8 @@ Members may only be added and removed from an active organization.
 The minimum number of members is 0.
 The maximum number of members is the number of purchased members seats.
 Members may also be pro users.
-A member may only belong to a single organization at a time.
+A member can only belong to a single organization at a time.
+A member cannot own any other organizations.
 
 ## Owners
 
@@ -35,6 +36,8 @@ An organization may only have one owner.
 The owner is not a member of the organization by default.
 The owner is the only one who may add or remove members from their organization.
 An owner cannot also be a pro user.
+An owner cannot own any other organizations.
+An owner cannot be a member of any other organization.
 
 ### Subscriptions
 
@@ -43,6 +46,7 @@ Subscriptions can be activated, updated, or cancelled.
 An organization is active or inactive based on its current subscription status.
 
 The cost of the subscription is determined by the monthly cost, which is applied to the `subscription.quantity` value.
+All subscriptions belong to the `org` plan on Stripe.
 The organization plan being subscribed to has a monthly cost of $1, so variable pricing is achieved through varying the quantity of the subscription.
 
 #### Activating Subscriptions
