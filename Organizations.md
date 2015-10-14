@@ -35,6 +35,7 @@ A member cannot own any other organizations.
 An organization may only have one owner.
 The owner is not a member of the organization by default.
 The owner is the only one who may add or remove members from their organization.
+An owner may be a member of their own organization.
 An owner cannot also be a pro user.
 An owner cannot own any other organizations.
 An owner cannot be a member of any other organization.
