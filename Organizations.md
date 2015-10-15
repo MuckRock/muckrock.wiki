@@ -63,6 +63,16 @@ It also provides the owner with an indication of the monthly cost and monthly re
 When the organization is inactive, the activation page form presents a Stripe Checkout input upon submission.
 This collect's the owner's current credit card information and uses it to begin charging a subscription to their customer account.
 
+Before activating the subscription, the monthly cost and monthly requests are recalculated.
+If the number of seats chosen in the activation form is different from the current number of seats, the price is increased or decreased based on the calculations above.
+These calculations are based on the current monthly value and current monthly requests to determine the new cost and request count of the org.
+This should afford staff the flexibility to tailor organization plans to a specific customer, while allowing for consistency in calculation whether or not staff involve themselves in the process.
+
+When a subscription is activated, the owner is subscribed to the `org` plan.
+The quantity of the subscription is based on the freshly calculated monthly cost.
+The subscription ID is saved to the organization.
+Finally, the org is set to an active state.
+
 #### Updating Subscriptions
 
 The update page uses the same form for choosing member seats as the activation page.
