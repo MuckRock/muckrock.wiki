@@ -63,10 +63,6 @@ It also provides the owner with an indication of the monthly cost and monthly re
 When the organization is inactive, the activation page form presents a Stripe Checkout input upon submission.
 This collect's the owner's current credit card information and uses it to begin charging a subscription to their customer account.
 
-If the number of seats does not change, then no update is applied.
-Otherwise, the monthly price and monthly requests are updated to correspond to the new number of seats.
-The quantity of the subscription is then updated based on the new monthly price.
-
 #### Updating Subscriptions
 
 The update page uses the same form for choosing member seats as the activation page.
