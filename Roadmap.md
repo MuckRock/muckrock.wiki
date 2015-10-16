@@ -22,12 +22,14 @@ __Project pages give readers an easy way to see and support our work__
 
 **Benefit:** New way to generate revenue through project funding, increase traffic through better ways to show our work.
 
-
+~~Crowdfunding Enhancements~~
+======================
+* Crowdfunding on projects
 
 ~~Estimated Completion Date Handling~~
 ============================
 * Add estimated completion date field.
-* Only follow up every six months unless past estimated completion date.
+* Only follow up on the estimated completion date, unless it has passed.
 * Allow user to set estimated completion date.
 * Include estimated completion date in follow up email.
 
@@ -36,6 +38,41 @@ __Project pages give readers an easy way to see and support our work__
 * Allow letting specific users view shared embargoed requests
 * Allow letting specific users take action on shared embargoed requests (two level of sharing: view and edit)
 * Way to invite unregistered users to join site (simple email that says ~ Joe would like to share a request with you. Register here, and then let them know when you're ready)
+
+~~Request Page Refresh~~
+=================
+
+Improve Organizations
+=================
+* Change org model to reflect the $100/3 members/50 requests default
+* Add member seats for $20, also gets an extra 10 requests
+* Move to a single Stripe plan for billing
+
+Improved Email Notifications
+======================
+* Monthly summary emails.
+* Daily Task Summary Emails
+* Built-in Stat Emails
+* Appeal Reminders
+* Rich HTML + Plaintext
+* Summary emails to agencies letting them know what's open in liu of mass emails.
+
+Support Users
+===========
+* Allow purchase of requests for users.
+* Show user crowdfunding page
+* Enhanced user profile.
+
+Profile Page Refresh
+================
+
+Integrate search + filtering
+====================
+* Add full-text search of OCRd material via DocCloud
+* More advanced search (by filetype?)
+* Merge search and filter interfaces
+* Have search rank more intelligently
+* Have search cover users, agencies, jurisdiction.
 
 More Tasks
 =========
@@ -73,10 +110,6 @@ Stripe Analytics in Stats
 * Include various types of stripe data into analytics (breaking out crowdfunding request payments vs. crowdfunding reporting vs. pro vs. community vs request fees vs ?)
 * Load this data retroactively to early days of site
 
-~~Crowdfunding Enhancements~~
-======================
-* Crowdfunding on projects
-
 Generic Tasks
 ===========
 * Allow creation and assignment of generic tasks
@@ -84,20 +117,6 @@ Generic Tasks
 * Allow users to email in tasks
     - to task+secretkey@tasks.muckrock.com
     - to task+secretkey+tuesday@tasks.muckrock.com will snooze task until tuesday
-
-Support Users
-===========
-* Allow purchase of requests for users.
-* Show user crowdfunding page
-* Enhanced user profile.
-
-Integrate search + filtering
-====================
-* Add full-text search of OCRd material via DocCloud
-* More advanced search (by filetype?)
-* Merge search and filter interfaces
-* Have search rank more intelligently
-* Have search cover users, agencies, jurisdiction.
 
 Request Mix Ins
 ============
@@ -140,14 +159,7 @@ Appeals and Complicated Requests
 * Way to break out appeals from normal request flow as a "sub request"
 * Way to break out complicated requests (such as referrals) into a sub-request.
 
-Improved Email Notifications
-======================
-* Monthly summary emails.
-* Daily Task Summary Emails
-* Built-in Stat Emails
-* Appeal Reminders
-* Rich HTML + Plaintext
-* Summary emails to agencies letting them know what's open in liu of mass emails.
+
 
 Built-in Dashboard
 ==============
@@ -212,27 +224,16 @@ Get Off Google Analytics
 ===================
 * Move to self-hosted Piwik
 
-~~Request Page Refresh~~
-=================
-
-Profile Page Refresh
-================
-
-Agency Page Refresh
-================
-
 Jurisdiction Page Refresh
 ===================
 
 Homepage Refresh
 ===============
 
-
 Request Tracking
 =============
 * Allow users to track requests not filed through MuckRock on MuckRock.
 * Fee after 10 requests to unlock "unlimited" request tracking.
-
 
 Caching Experiments & Site Speedup
 =============================
