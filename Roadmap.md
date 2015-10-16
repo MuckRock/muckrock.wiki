@@ -60,11 +60,6 @@ Improve upgrade flow
 * Include embargo button for non-pro users, prompting them to upgrade
 * Make special offer for community users wanting to embargo costing just $20 for first month.
 
-Improve upgrade flow
-================
-* Include embargo button for non-pro users, prompting them to upgrade
-* Make special offer for community users wanting to embargo costing just $20 for first month.
-
 Question and Answer Improvements
 ==========
 * Include questions in sitemap.
@@ -100,7 +95,9 @@ Integrate search + filtering
 ====================
 * Add full-text search of OCRd material via DocCloud
 * More advanced search (by filetype?)
-* The search and filtering systems should be the same.
+* Merge search and filter interfaces
+* Have search rank more intelligently
+* Have search cover users, agencies, jurisdiction.
 
 Request Mix Ins
 ============
@@ -187,12 +184,6 @@ On-site Marketing Tools
 ==================
 * Bring back utility of sidebars for promoting crowdfunding campaigns, news content, etc.
 * Create areas on home page to promote news content.
-
-Search & Filtering
-==================
-* Merge search and filter interfaces
-* Have search rank more intelligently
-* Have search cover users, agencies, jurisdiction.
 
 Twitter & Site archiving
 ==================
