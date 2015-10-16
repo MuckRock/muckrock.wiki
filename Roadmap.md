@@ -31,7 +31,7 @@ __Project pages give readers an easy way to see and support our work__
 * Allow user to set estimated completion date.
 * Include estimated completion date in follow up email.
 
-Basic Request Collaboration
+~~Basic Request Collaboration~~
 ======================
 * Allow letting specific users view shared embargoed requests
 * Allow letting specific users take action on shared embargoed requests (two level of sharing: view and edit)
