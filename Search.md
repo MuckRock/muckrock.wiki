@@ -1,7 +1,8 @@
 # Problem
 
-The revised search interface should solve two primary problems.
-The first is the complete and total failure of search as it currently is.
+Search, as it is currently implemented, is a complete interface failure.
+This stems from two primary problems.
+The first is the untrustworthiness of search results.
 Query results are unreliable, incomplete, and unnavigable.
 This is exacerbated by an obsolete technical foundation and information architecture.
 The second is the fracturing of information across the website.
@@ -15,6 +16,7 @@ The primary solution is to _stop displaying entire database dumps as a user inte
 The responsibility we have in implementing this solution is to reliably surface relevant information in an informed way.
 A unified search interface should provide a _trustworthy_ and _comprehensive_ way of asking questions against all of MuckRock's datasets.
 That is to say, if no results exist for a query, it should be absolutely true that no objects for that search exist anywhere in our system.
+Tertiary solutions include clarifying the information architecture, cataloging data types, and providing better starting points for queries.
 
 The principle object in this interface is the array of **results**.
 The state of results is transformed by two functions, **search** and **sort**.
