@@ -29,11 +29,15 @@ Therefore, sorts may only be performed following the initial search.
 This should provide a clearer interaction model for the user.
 They will be presented with a single question: "what are you looking for?"
 
+## Search
+
 Search should be an array of filters.
 Model, keyword, date, user, status, and agency are some possible filters.
 Each filter in the array should be applied iteratively.
 We should expect to increase the variety of the filters moving forward.
 Search should be performed on the server, providing the client with the result array.
+
+## Sort
 
 Sort should only be a single comparative value.
 Name and date are two possible sorts.
