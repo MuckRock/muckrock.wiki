@@ -45,6 +45,15 @@ The exception to this is the keyword filter, which should always be visible and 
 
 **Question** Should filters also have a +/– attribute, e.g. `AND NOT x OR y`?
 
+```
+filters = Array
+
+filter = {
+    key: String,
+    values: Array
+}
+```
+
 ## Sort
 
 Sort should only be a single comparative value.
