@@ -43,7 +43,7 @@ For simplicity of implementation and communication, that means each successive f
 
 The exception to this is the keyword filter, which should always be visible and behave like a typical keyword search input.
 
-**Question** Should filters also have a +/– attribute? Should we be able to say _AND NOT X OR Y_?
+**Question** Should filters also have a +/– attribute, e.g. `AND NOT x OR y`?
 
 ## Sort
 
