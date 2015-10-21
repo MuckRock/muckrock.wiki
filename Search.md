@@ -56,6 +56,16 @@ filter = {
 
 ## Sort
 
-Sort should only be a single comparative value.
+Only one sort may be applied at a time.
+Each sort has a comparative value and a direction.
 Name and date are two possible sorts.
 Sort should be performed on the client side, after a list of search results has been delivered from the server.
+
+**Question** How do we sort different models with different attributes? Should we?
+
+```
+sort = {
+    by: String,
+    direction: ascending|descending
+}
+```
