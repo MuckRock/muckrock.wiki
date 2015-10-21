@@ -65,7 +65,7 @@ Sort should be performed on the client side, after a list of search results has 
 
 ```
 sort = {
-    by: String,
-    direction: ascending|descending
+    comparison: String,
+    direction: (ascending|descending)
 }
 ```
