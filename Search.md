@@ -1,6 +1,6 @@
 # Problem
 
-Search, as it is currently implemented, is a complete interface failure.
+Search, as it is currently implemented, is a failure.
 This stems from two primary problems.
 The first is the untrustworthiness of search results.
 Query results are unreliable, incomplete, and unnavigable.
