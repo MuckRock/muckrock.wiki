@@ -37,10 +37,12 @@ We should expect to increase the variety of the filters moving forward.
 Search should be performed on the server, providing the client with the result array.
 
 Each search filter should have an attribute (type, user, agency) and value (Request, Michael Morisy, FBI).
-Filters should be combined using AND logic.
+Filters should be combined using AND operations.
 For simplicity of implementation and communication, that means each successive filter makes the search increasingly specific.
 
 The exception to this is the keyword filter, which should always be visible and behave like a typical keyword search input.
+
+**Filters should be able to have multiple values. This is a specific user feature request, and it makes sense to have. How should this be implemented? Technically, this is an OR operator (Status is completed OR rejected).***
 
 ## Sort
 
