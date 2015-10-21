@@ -1,0 +1,38 @@
+# Problem
+
+The revised search interface should solve two primary problems.
+The first is the complete and total failure of search as it currently is.
+Query results are unreliable, incomplete, and unnavigable.
+This is exacerbated by an obsolete technical foundation and information architecture.
+The second is the fracturing of information across the website.
+Data in contained in model-specific silos, without any united navigation or relationship between datasets.
+This is exacerbated by an obsolete information architecture and an ever-expanding scope.
+
+# Solution
+
+The solution to this two-fold problem is itself multifaceted.
+The primary solution is to _stop displaying entire database dumps as a user interface._
+The responsibility we have in implementing this solution is to reliably surface relevant information in an informed way.
+A unified search interface should provide a _trustworthy_ and _comprehensive_ way of asking questions against all of MuckRock's datasets.
+That is to say, if no results exist for a query, it should be absolutely true that no objects for that search exist anywhere in our system.
+
+The principle object in this interface is the array of **results**.
+The state of results is transformed by two functions, **search** and **sort**.
+Search filters the results, while sort reorders the results.
+The state of search and sort are their inputs.
+Search and sort should maintain their state independent from one another.
+
+A result array should not be produced without a search.
+Therefore, sorts may only be performed following the initial search.
+This should provide a clearer interaction model for the user.
+They will be presented with a single question: "what are you looking for?"
+
+Search should be an array of filters.
+Model, keyword, date, user, status, and agency are some possible filters.
+Each filter in the array should be applied iteratively.
+We should expect to increase the variety of the filters moving forward.
+Search should be performed on the server, providing the client with the result array.
+
+Sort should only be a single comparative value.
+Name and date are two possible sorts.
+Sort should be performed on the client side, after a list of search results has been delivered from the server.
