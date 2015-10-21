@@ -33,11 +33,12 @@ They will be presented with a single question: "what are you looking for?"
 
 Search should be an array of filters.
 Model, keyword, date, user, status, and agency are some possible filters.
-Each filter in the array should be applied iteratively.
 We should expect to increase the variety of the filters moving forward.
 Search should be performed on the server, providing the client with the result array.
 
 Each search filter should have three values: operator (AND/OR/NOT), attribute, and value.
+In order to apply operators in a straightforward way, filters should applied iteratively and should be rearrangeable.
+In other words, the UI for filters should literally depict the search filter array.
 
 ## Sort
 
