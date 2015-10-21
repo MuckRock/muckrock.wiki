@@ -43,7 +43,7 @@ For simplicity of implementation and communication, that means each successive f
 
 The exception to this is the keyword filter, which should always be visible and behave like a typical keyword search input.
 
-**Question** Should filters also have a +/– attribute, e.g. `AND NOT x OR y`?
+**Question** Should filters also have a positivity attribute, e.g. `AND x or y` and `AND NOT x OR y`?
 
 ```
 filters = Array
