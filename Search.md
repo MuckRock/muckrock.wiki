@@ -37,6 +37,8 @@ Each filter in the array should be applied iteratively.
 We should expect to increase the variety of the filters moving forward.
 Search should be performed on the server, providing the client with the result array.
 
+Each search filter should have three values: logical conjunction (AND/OR/NOT), attribute, and value.
+
 ## Sort
 
 Sort should only be a single comparative value.
