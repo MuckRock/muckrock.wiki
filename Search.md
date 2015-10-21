@@ -36,7 +36,7 @@ Model, keyword, date, user, status, and agency are some possible filters.
 We should expect to increase the variety of the filters moving forward.
 Search should be performed on the server, providing the client with the result array.
 
-Each search filter should have an attribute (type, user, agency) and an array of values ([Request], [Michael Morisy], [FBI, CIA, NSA]).
+Each search filter should have an attribute (`type`, `user`, `agency`) and an array of values (`[Request]`, `[Michael Morisy]`, `[FBI, CIA, NSA]`).
 Values of filters should be combined using OR operations.
 Filters should be combined using AND operations.
 For simplicity of implementation and communication, that means each successive filter makes the search increasingly specific.
