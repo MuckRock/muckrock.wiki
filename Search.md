@@ -47,6 +47,8 @@ The exception to this is the keyword filter, which should always be visible and 
 
 **Question** Should filters also have a positivity attribute, e.g. `AND x or y` and `AND NOT x OR y`?
 
+**Question** Should search be applied to a single model at a time, or across all models? Single model at a time is _way_ simpler, and even search UI like Facebook's splinters it search by model.
+
 ```
 filters = Array
 
