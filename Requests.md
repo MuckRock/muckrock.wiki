@@ -1,5 +1,10 @@
 ## Embargo
 
+An embargo keeps a request private.
+Embargoes serve the needs of our journalist users, who may want to keep their research private until their story is published (don't scoop our own users!).
+Staff, pros, betas, proxies, and org members have permission to embargo requests.
+Staff and organization members may apply a **permanent embargo**.
+
 ### Setting an embargo
 
 Embargo should be allowed if the user can embargo and edit the request.
@@ -10,7 +15,6 @@ Users without permission to embargo should not be allowed to set one.
 
 The embargo should be able to be updated.
 If the request is in a closed state, it needs a date to be applied.
-Staff and organization members should have permission apply a **permanent embargo**.
 A request with a permanent embargo should stay embargoed indefinitely.
 
 The default and maximum duration for an embargo is **30 days**.
