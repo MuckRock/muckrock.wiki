@@ -41,6 +41,8 @@ Values of filters should be combined using OR operations.
 Filters should be combined using AND operations.
 For simplicity of implementation and communication, that means each successive filter makes the search increasingly specific.
 
+e.g. `((User is a OR b OR c) AND (Agency is d OR e) AND (Tag is f OR g OR h OR i))`
+
 The exception to this is the keyword filter, which should always be visible and behave like a typical keyword search input.
 
 **Question** Should filters also have a positivity attribute, e.g. `AND x or y` and `AND NOT x OR y`?
