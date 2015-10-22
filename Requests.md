@@ -1,3 +1,28 @@
+## Sharing
+
+A request may be shared with other MuckRock users.
+There are three roles for sharing: creator, editor, and viewer.
+There are two permissions for sharing: read and write.
+A viewer has permission to read.
+Creators and editors both have permission to read and write.
+A creator is distinct from an editor in that a creator may never have their permissions changed, while an editor's permissions may be changed.
+
+Anyone with read permission may view a request under embargo.
+
+### Changing roles
+
+Anyone with write access may add an editor or viewer at any time.
+Anyone with write access may demote an editor to a viewer.
+Anyone with write access may promote a viewer to an editor.
+Editors may also revoke their own access, if they choose.
+
+### Private URLs
+
+An editor or creator may generate a **private URL** if the request is under embargo.
+This private URL is the regular request URL with an extra `key` argument.
+As long as the `key` in the URL matches the `key` saved to the request, anyone (even a logged out user) may view the request despite the embargo.
+Each time the private URL is generated, a new key is randomly generated.
+
 ## Embargo
 
 An **embargo** keeps a request private.
