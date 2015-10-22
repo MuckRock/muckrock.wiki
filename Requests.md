@@ -1,6 +1,6 @@
 ## Embargo
 
-An embargo keeps a request private.
+An **embargo** keeps a request private.
 Embargoes serve the needs of our journalist users, who may want to keep their research private until their story is published (don't scoop our own users!).
 Staff, pros, betas, proxies, and org members have permission to embargo requests.
 Staff and organization members may apply a **permanent embargo**.
