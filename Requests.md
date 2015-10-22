@@ -35,8 +35,6 @@ An embargo without an expiration date should not expire.
 
 ## Dates
 
-### Setting dates
-
 Dates are calculated when a request sends or receives a communication:
 
 * If `date_submitted` is `None`, this is the first submission:
