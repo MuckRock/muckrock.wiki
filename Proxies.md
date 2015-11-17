@@ -10,7 +10,7 @@ The following states have the option of invoking a resident-only restriction on 
 
 See below for specifics.
 
-###Alabama
+```###Alabama```
 
 #####Name of Filing Agent:
 Hollis L. Carson
