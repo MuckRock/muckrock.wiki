@@ -12,12 +12,12 @@ See below for specifics.
 
 ###Alabama
 
-_#####Name of Filing Agent:_
+#####Name of Filing Agent:
 Hollis L. Carson
-_#####Filing Agent's Address:_
+#####Filing Agent's Address:
 4880 Woodmont Drive
 Tuscumbia, AL 35674
-_#####Filing Agent's Email:_ sascha.gran@gmail.com
+#####Filing Agent's Email: sascha.gran@gmail.com
 
 ###Arkansas
 
