@@ -10,7 +10,7 @@ The following states have the option of invoking a resident-only restriction on 
 
 See below for specifics.
 
-###Alabama
+##Alabama
 
 #####Name of Filing Agent:
 Hollis L. Carson
@@ -19,14 +19,14 @@ Hollis L. Carson
 Tuscumbia, AL 35674
 #####Filing Agent's Email: sascha.gran@gmail.com
 
-###Arkansas
+##Arkansas
 
-###Missouri
+##Missouri
 
-###Montana
+##Montana
 
-###New Hampshire?
+##New Hampshire?
 
-###Tennessee
+##Tennessee
 
-###Virginia
+##Virginia
