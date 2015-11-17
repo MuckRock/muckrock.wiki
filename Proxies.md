@@ -23,12 +23,12 @@ sascha.gran@gmail.com
 ##Arkansas
 
 #####Name of Filing Agent:
-
+Pierce Presley
 #####Filing Agent's Address:
-
-
+1904 Wilson Street
+Malvern, Arkansas 72104
 #####Filing Agent's Email: 
-
+pierce.presley@gmail.com
 
 
 ##Missouri
