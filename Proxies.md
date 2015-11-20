@@ -1,14 +1,26 @@
-The following states have the option of invoking a resident-only restriction on records requests:
+**PLEASE PLEASE PLEASE** mark out-of-state rejections [on this project](https://www.muckrock.com/project/out-of-state-rejections-9/). This is critical for justifying why folks would volunteer for us and for explaining how bad these laws are, as well as planning strategy.
 
-* Alabama
-* Arkansas
-* Missouri
-* Montana
-* New Hampshire?
-* Tennessee
-* Virginia
+The following states have the option of invoking a resident-only restriction on records requests (via [Q&A](https://www.muckrock.com/questions/what-states-must-you-be-a-resident-to-file-a-public-records-request-in-9)):
+
+
+* Alabama (One volunteer)
+* Arkansas (One volunteer)
+* Delaware (Need Two)
+* Georgia*  (Need Two)
+* Missouri* (One volunteer)
+* New Hampshire (Need Two)
+* New Jersey*  (Need Two)
+* Tennessee (All set!)
+* Virginia (Have Two if Pardo is still on board + need to add Nash)
 
 See below for specifics.
+
+The spreadsheet of people who submitted [via Google Docs is here](https://docs.google.com/spreadsheets/d/1k9VJRqsL6Gpztlak-A14zkTARD_fU_kRuB-T-eAH5dI/edit#gid=0). The code for the form:
+
+```html
+<iframe src="https://docs.google.com/forms/d/1auUaNjY-SUld8dreTH1NU_M4tuF7Ty3lT6mVW2e5Xro/viewform?embedded=true" width="550" height="700" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
+```
+
 
 ##Alabama
 
