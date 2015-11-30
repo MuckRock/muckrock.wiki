@@ -34,7 +34,7 @@ In no particular order...
 # Libraries
   - upgrade django whenever we fall behind by 2 versions (ie if we are on 1.5 upgrade once 1.7 is released)
   - when we upgrade django is probably a good time to upgrade other third party libraries as well
-  - [Django Package Monitor](https://github.com/yunojuno/django-package-monitor)
+  - We could use [Django Package Monitor](https://github.com/yunojuno/django-package-monitor) or https://requires.io/ to keep track of packages which need to be updated
 
 # Settings
   - settings could be better organized
