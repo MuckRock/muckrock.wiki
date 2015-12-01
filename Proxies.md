@@ -15,12 +15,9 @@ The following states have the option of invoking a resident-only restriction on 
 
 See below for specifics.
 
-The spreadsheet of people who submitted [via Google Docs is here](https://docs.google.com/spreadsheets/d/1k9VJRqsL6Gpztlak-A14zkTARD_fU_kRuB-T-eAH5dI/edit#gid=0). The code for the form:
+The OLD, NON-WORKING spreadsheet of people who submitted [via Google Docs is here](https://docs.google.com/spreadsheets/d/1k9VJRqsL6Gpztlak-A14zkTARD_fU_kRuB-T-eAH5dI/edit#gid=0). The code for the form:
 
-```html
-<iframe src="https://docs.google.com/forms/d/1auUaNjY-SUld8dreTH1NU_M4tuF7Ty3lT6mVW2e5Xro/viewform?embedded=true" width="550" height="700" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
-```
-
+[The new spreadsheet is here](https://docs.google.com/spreadsheets/d/1rxl8vg5ncRsV7mUl72V96x6oEXdH6Pmg5V-r7lyC-wM/edit)
 
 ##Alabama
 
