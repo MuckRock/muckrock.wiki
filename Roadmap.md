@@ -25,16 +25,16 @@ __Project pages give readers an easy way to see and support our work__
 
 * Crowdfunding on projects
 
-# ~~Request Page Refresh~~
+# ~~[Request Page Refresh](https://github.com/MuckRock/muckrock/wiki/Requests)~~
 
-## ~~Estimated Completion Date Handling~~
+## ~~[Estimated Completion Date Handling](https://github.com/MuckRock/muckrock/wiki/Requests#dates)~~
 
 * Add estimated completion date field.
 * Only follow up on the estimated completion date, unless it has passed.
 * Allow user to set estimated completion date.
 * Include estimated completion date in follow up email.
 
-## ~~Basic Request Collaboration~~
+## ~~[Basic Request Collaboration](https://github.com/MuckRock/muckrock/wiki/Requests#sharing)~~
 
 * Allow letting specific users view shared embargoed requests
 * Allow letting specific users take action on shared embargoed requests (two level of sharing: view and edit)
