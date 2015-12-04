@@ -40,7 +40,7 @@ __Project pages give readers an easy way to see and support our work__
 * Allow letting specific users take action on shared embargoed requests (two level of sharing: view and edit)
 * Way to invite unregistered users to join site (simple email that says ~ Joe would like to share a request with you. Register here, and then let them know when you're ready)
 
-# ~~Improve Organizations~~
+# ~~[Improve Organizations](https://github.com/MuckRock/muckrock/wiki/Organizations)~~
 
 * Change org model to reflect the $100/3 members/50 requests default
 * Add member seats for $20, also gets an extra 10 requests
