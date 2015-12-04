@@ -40,7 +40,7 @@ __Project pages give readers an easy way to see and support our work__
 * Allow letting specific users take action on shared embargoed requests (two level of sharing: view and edit)
 * Way to invite unregistered users to join site (simple email that says ~ Joe would like to share a request with you. Register here, and then let them know when you're ready)
 
-# Improve Organizations
+# ~~Improve Organizations~~
 
 * Change org model to reflect the $100/3 members/50 requests default
 * Add member seats for $20, also gets an extra 10 requests
@@ -132,7 +132,7 @@ __Project pages give readers an easy way to see and support our work__
 
 # Files of Unusual Size
 
-* Web based way to upload files
+* ~~Web based way to upload files~~
 - https://github.com/konklone/bit.voyage#working-demo
 * Handled of files up to 100GB
 
@@ -185,7 +185,7 @@ __Project pages give readers an easy way to see and support our work__
 
 # On-site Marketing Tools
 
-* Bring back utility of sidebars for promoting crowdfunding campaigns, news content, etc.
+* ~~Bring back utility of sidebars for promoting crowdfunding campaigns, news content, etc.~~
 * Create areas on home page to promote news content.
 
 # Twitter & Site archiving
@@ -243,7 +243,7 @@ __Project pages give readers an easy way to see and support our work__
 
 
 * Spam filtering on orphans
-* Test classifying response tasks
+* ~~Test classifying response tasks~~
 * Evaluate whether system of classifications needs to change
 
 ## Whitewash
