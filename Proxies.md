@@ -1,5 +1,30 @@
 **PLEASE PLEASE PLEASE** mark out-of-state rejections [on this project](https://www.muckrock.com/project/out-of-state-rejections-9/). This is critical for justifying why folks would volunteer for us and for explaining how bad these laws are, as well as planning strategy.
 
+[Our agreement that all proxies must sign and return](https://www.dropbox.com/s/iwh5mj947861rg8/Proxy%20Agreement.doc?dl=0).
+
+Sample email:
+
+>Hi,
+
+> Thank you so much for your interest in volunteering to help us continue letting journalists and others file requests in states that require a proxy; I can't tell you how much I appreciate your help in continuing important projects like the Private Prisons, Biometrics Project, and more.
+
+>On an ongoing basis, there's not a whole lot you need to do, but occasionally it's likely we'll ask you to submit proof of citizenship to agencies that demand it. This is usually just an in-state address or a copy of a driver's license that's scanned and mailed over.
+
+> This might happen a few timers a year, or never. We try and keep two active proxies in each state that requires them.
+
+> If you're OK with this, then we just need to confirm a few things:
+
+> a) You're a current resident and citizen of the state you're volunteering in.
+> b) You have some form of address that can be provided to agencies.
+> c) You're a citizen of the state (this can be hard to define, but usually if you pay taxes primarily to that state and/or have a driver's license or other kind of state-issued identification, you're set).
+
+> Typically how it works is we first submit a request as usual with the original requester's name. Then, if the request is rejected, it will be resubmitted with our proxy's name, and a statement that they are a citizen of the state. If that is rejected, we'll reach out to you for whatever confirmation is needed by the agency.
+
+> If a, b, and c are all set, then we just need you to sign and return the attached document. If you have any questions at all, please just ask! And if you decide this isn't right for you, we completely understand and appreciate your interest.
+
+> Thanks,
+
+
 The following states have the option of invoking a resident-only restriction on records requests (via [Q&A](https://www.muckrock.com/questions/what-states-must-you-be-a-resident-to-file-a-public-records-request-in-9)):
 
 
