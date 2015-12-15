@@ -57,11 +57,11 @@ __Project pages give readers an easy way to see and support our work__
 
 # Support Users
 
-* Allow purchase of requests for users.
+* ~~Allow purchase of requests for users.~~
 * Show user crowdfunding page
-* Enhanced user profile.
+* ~~Enhanced user profile.~~
 
-# Profile Page Refresh
+# ~~Profile Page Refresh~~
 
 # Integrate search + filtering
 
