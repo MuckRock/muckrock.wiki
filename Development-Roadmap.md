@@ -44,6 +44,7 @@ In no particular order...
 # Code Review
   - we should be reviewing each others code more
     - i know this is hard with my schedule - maybe use gits code commenting feature more?
+    - we could handle merges into master as pull requests, giving us a chance to voice concerns before they're live. this wouldn't make sense for bugfixes, but would for new features.
   - be more conservative with pylint disables
     - ~~go through and change old style id # disables to new style name disables so its easy to see whats being disabled~~
     - see if any of them can be removed 
