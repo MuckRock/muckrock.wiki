@@ -63,6 +63,8 @@ __Project pages give readers an easy way to see and support our work__
 
 # ~~Profile Page Refresh~~
 
+# ~~Homepage Refresh~~
+
 # Integrate search + filtering
 
 * Add full-text search of OCRd material via DocCloud
@@ -216,8 +218,6 @@ __Project pages give readers an easy way to see and support our work__
 * Move to self-hosted Piwik
 
 # Jurisdiction Page Refresh
-
-# Homepage Refresh
 
 # Request Tracking
 
