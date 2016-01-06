@@ -6,3 +6,7 @@ If no activity exists within the duration, no digest is sent.
 Activity initiated by the user—e.g. `User submitted request`—is excluded.
 People know what they've done.
 The point of the digest is to tell them about stuff they would otherwise not be aware of.
+
+# Notifications
+
+# Receipts
