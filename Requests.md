@@ -35,6 +35,7 @@ Staff and organization members may apply a **permanent embargo**.
 Embargo should be allowed if the user can embargo and edit the request.
 Users without permission to edit the request should not be able to change the embargo.
 Users without permission to embargo should not be allowed to set one.
+When an embargo is set, all the followers of a request should be unsubscribed.
 
 ### Updating an embargo
 
