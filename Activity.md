@@ -48,7 +48,7 @@ A few proposals (mostly semantic, but that's important in this case):
 
 # Crowfund
 
-* `Crowdfund` started for `request` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L167-L171))
+* [`Crowdfund` started for `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L324-L328)
 * `Crowdfund` started for `project`
 * `Crowdfund` succeeded
 * `Crowdfund` ended
