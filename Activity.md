@@ -24,7 +24,7 @@ A few proposals (mostly semantic, but that's important in this case):
 * `Agency` found no responsive documents for `request`
 * `Agency` requires fix on `request`
 * `Agency` requires payment on `request`
-* `User` submitted `request` to `agency`
+* [`User` submitted `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L189-L194)
 * `User` followed up on `request` to `agency`
 * `User` appealed `request` to `agency`
 * [`User` paid fees on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L213-L217)
