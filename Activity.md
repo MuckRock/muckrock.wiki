@@ -27,9 +27,9 @@ A few proposals (mostly semantic, but that's important in this case):
 * `User` submitted `request` to `agency`
 * `User` followed up on `request` to `agency`
 * `User` appealed `request` to `agency`
-* `User` paid fees on `request` to `agency` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L167-L171))
-* `User` embargoed `request` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L141-L145))
-* `User` unembargoed `request` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L167-L171))
+* [`User` paid fees on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L213-L217)
+* [`User` embargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L141-L145)
+* [`User` unembargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L167-L171)
 * `User` cloned `request`
 * `User` changed the status of `request`
 * `User` flagged `request`
@@ -65,5 +65,9 @@ A few proposals (mostly semantic, but that's important in this case):
 
 # Project
 
-* [`User` created `project`](https://github.com/MuckRock/muckrock/blob/0d7925507b73f43e8410f9fa1c8bebb9f8098d7f/muckrock/project/views.py#L53)
-* [`User` updated `project`](https://github.com/MuckRock/muckrock/blob/0d7925507b73f43e8410f9fa1c8bebb9f8098d7f/muckrock/project/views.py#L146)
+* [`User` created `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L53)
+* [`User` updated `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L146)
+* [`User` added `request` to `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L134)
+* [`User` added `article` to `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L137)
+* [`User` removed `request` from `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L141)
+* [`User` removed `article` from `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L144)
