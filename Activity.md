@@ -30,7 +30,7 @@ A few proposals (mostly semantic, but that's important in this case):
 * [`User` paid fees on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L213-L217)
 * [`User` embargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L141-L145)
 * [`User` unembargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L167-L171)
-* `User` cloned `request`
+* [`User` cloned `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L246-L250)
 * `User` changed the status of `request`
 * `User` flagged `request`
 * `User` granted edit access to `request` to `User`
