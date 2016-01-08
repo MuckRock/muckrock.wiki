@@ -65,4 +65,5 @@ A few proposals (mostly semantic, but that's important in this case):
 
 # Project
 
-* `User` created `project` ([ref](https://github.com/MuckRock/muckrock/blob/0d7925507b73f43e8410f9fa1c8bebb9f8098d7f/muckrock/project/views.py#L53))
+* [`User` created `project`](https://github.com/MuckRock/muckrock/blob/0d7925507b73f43e8410f9fa1c8bebb9f8098d7f/muckrock/project/views.py#L53)
+* [`User` updated `project`](https://github.com/MuckRock/muckrock/blob/0d7925507b73f43e8410f9fa1c8bebb9f8098d7f/muckrock/project/views.py#L146)
