@@ -27,9 +27,9 @@ A few proposals (mostly semantic, but that's important in this case):
 * `User` submitted `request` to `agency`
 * `User` followed up on `request` to `agency`
 * `User` appealed `request` to `agency`
-* `User` paid fees on `request` to `agency`
-* `User` embargoed `request`
-* `User` unembargoed `request`
+* `User` paid fees on `request` to `agency` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L167-L171))
+* `User` embargoed `request` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L141-L145))
+* `User` unembargoed `request` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L167-L171))
 * `User` cloned `request`
 * `User` changed the status of `request`
 * `User` flagged `request`
@@ -48,7 +48,7 @@ A few proposals (mostly semantic, but that's important in this case):
 
 # Crowfund
 
-* `Crowdfund` started for `request`
+* `Crowdfund` started for `request` ([ref](https://github.com/MuckRock/muckrock/blob/f4ed9fae5aa3ceeff79e8dffff31be2dea75148f/muckrock/foia/views/actions.py#L167-L171))
 * `Crowdfund` started for `project`
 * `Crowdfund` succeeded
 * `Crowdfund` ended
@@ -62,3 +62,7 @@ A few proposals (mostly semantic, but that's important in this case):
 
 * `User` asked `question`
 * `User` answered `question`
+
+# Project
+
+* `User` created `project` ([ref](https://github.com/MuckRock/muckrock/blob/0d7925507b73f43e8410f9fa1c8bebb9f8098d7f/muckrock/project/views.py#L53))
