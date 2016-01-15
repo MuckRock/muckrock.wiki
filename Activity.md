@@ -28,13 +28,9 @@ A few proposals (mostly semantic, but that's important in this case):
 * [`User` followed up on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
 * [`User` appealed `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
 * [`User` paid fees on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L213-L217)
+* [`User` flagged `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L348-L352)
 * [`User` embargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L141-L145)
 * [`User` unembargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L167-L171)
-* [`User` flagged `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L348-L352)
-* [`User` granted edit access to `request` to `User`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L453-L458)
-* [`User` granted view access to `request` to `User`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L463-L468)
-* [`User` revoked edit access to `request` to `User`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L486-L491)
-* [`User` revoked view access to `request` to `User`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L486-L491)
 * [`Request` embargo expired](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/tasks.py#L291-L295)
 
 # Notes
