@@ -27,7 +27,6 @@ A few proposals (mostly semantic, but that's important in this case):
 * [`User` drafted `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L239-L243)
 * [`User` submitted `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L189-L194)
 * [`User` followed up on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
-* [`RobotUser` automatically followed up on `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/tasks.py#L291-L295)
 * [`User` appealed `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
 * [`User` paid fees on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L213-L217)
 * [`User` embargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L141-L145)
