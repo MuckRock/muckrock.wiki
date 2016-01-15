@@ -24,14 +24,12 @@ A few proposals (mostly semantic, but that's important in this case):
 * `Agency` found no responsive documents for `request`
 * `Agency` requires fix on `request`
 * `Agency` requires payment on `request`
-* [`User` drafted `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L239-L243)
 * [`User` submitted `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L189-L194)
 * [`User` followed up on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
 * [`User` appealed `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
 * [`User` paid fees on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L213-L217)
 * [`User` embargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L141-L145)
 * [`User` unembargoed `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/actions.py#L167-L171)
-* [`User` cloned `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L246-L250)
 * [`User` changed the status of `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L293-L297)
 * [`User` flagged `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L348-L352)
 * [`User` granted edit access to `request` to `User`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L453-L458)
