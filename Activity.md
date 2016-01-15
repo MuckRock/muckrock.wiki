@@ -36,7 +36,6 @@ A few proposals (mostly semantic, but that's important in this case):
 # Notes
 
 * `User` created `note`
-* [`User` added `note` to `request`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L293-L297)
 * `User` edited `note`
 * `User` deleted `note`
 
