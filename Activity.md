@@ -56,12 +56,3 @@ A few proposals (mostly semantic, but that's important in this case):
 
 * `User` asked `question`
 * `User` answered `question`
-
-# Project
-
-* [`User` created `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L53)
-* [`User` updated `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L146)
-* [`User` added `request` to `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L134)
-* [`User` added `article` to `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L137)
-* [`User` removed `request` from `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L141)
-* [`User` removed `article` from `project`](https://github.com/MuckRock/muckrock/blob/master/muckrock/project/views.py#L144)
