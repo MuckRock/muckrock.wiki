@@ -22,8 +22,8 @@ A few proposals (mostly semantic, but that's important in this case):
 * `Agency` completed `request`
 * `Agency` partially completed `request`
 * `Agency` found no responsive documents for `request`
-* `Agency` requires fix on `request`
-* `Agency` requires payment on `request`
+* `Agency` requires fix `request`
+* `Agency` requires payment `request`
 * [`User` submitted `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L189-L194)
 * [`User` followed up on `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
 * [`User` appealed `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/views.py#L406-L411)
