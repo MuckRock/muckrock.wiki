@@ -21,7 +21,7 @@ A few proposals (mostly semantic, but that's important in this case):
 * `Agency` rejected `request`
 * `Agency` completed `request`
 * `Agency` partially completed `request`
-* `Agency` found no responsive documents for `request`
+* `Agency` has no responsive documents `request`
 * `Agency` requires fix `request`
 * `Agency` requires payment `request`
 * [`User` submitted `request` to `agency`](https://github.com/MuckRock/muckrock/blob/master/muckrock/foia/views/composers.py#L189-L194)
