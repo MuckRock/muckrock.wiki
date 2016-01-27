@@ -24,17 +24,20 @@ In no particular order...
   - new versions of django have a built-in check command for settings, we could run this on codeship
   - we should probably actually test the provisioning of VMs some how
   - add tests for 3rd party app generated pages (api, api doc, robots, sitemap, etc)
+  - Should we add tests for JS? Use something like selenium?
 
 # QA
   - We should be checking Sentry regularly and fixing all issues there (Have some sort of formal process for this?)
     - Fixable issues that don't cause much problems should still be fixed ASAP to not hide real bugs
     - Intermittent errors (temporary network problems, etc) should just be cleared to not hide real problems
     - Confusing bugs should be studied and figured out - sometimes very odd things would be in here periodically, and upon closer inspection ended up being important things to fix
+  - Should we add sentry logging for JS errors?
 
 # Libraries
   - upgrade django whenever we fall behind by 2 versions (ie if we are on 1.5 upgrade once 1.7 is released)
   - when we upgrade django is probably a good time to upgrade other third party libraries as well
   - We could use [Django Package Monitor](https://github.com/yunojuno/django-package-monitor) or https://requires.io/ to keep track of packages which need to be updated
+    - I installed Django Package Monitor
 
 # Settings
   - settings could be better organized
@@ -43,26 +46,28 @@ In no particular order...
 
 # Code Review
   - we should be reviewing each others code more
-    - i know this is hard with my schedule - maybe use gits code commenting feature more?
+    - I know this is hard with my schedule - maybe use gits code commenting feature more?
     - we could handle merges into master as pull requests, giving us a chance to voice concerns before they're live. this wouldn't make sense for bugfixes, but would for new features.
   - be more conservative with pylint disables
     - ~~go through and change old style id # disables to new style name disables so its easy to see whats being disabled~~
     - see if any of them can be removed 
   - remove dead code - have accumulated some cruft over the years
+    - [Vulture](https://pypi.python.org/pypi/vulture) may be useful
 
 # Optimize site
   - make site run faster
+    - I think we're pretty fast now, need to make sure we don't regress on performance
   - good profiling/sql monitoring tools, middleware/django debug toolbar
     - [cProfile Middleware](https://github.com/omarish/django-cprofile-middleware)
     - [Request History Panel](https://github.com/djsutho/django-debug-toolbar-request-history)
   - new relic
-     - i find new relic impossible to decipher and it doesn't seem to correlate to anything
+     - I find new relic impossible to decipher and it doesn't seem to correlate to anything
   - have staff report slow pages
-  - run [page speed](https://developers.google.com/speed/pagespeed/) and [yslow](http://www.yslow.org) and other similar tools
+  - ~~ run [page speed](https://developers.google.com/speed/pagespeed/) and [yslow](http://www.yslow.org) and other similar tools ~~
 
 # Frontend Pipeline
  - better modularization/organization/structure for JS files, particularly
- - need to gzip and minify static assets (will help site performance post-initial page load)
+ - ~~ need to gzip and minify static assets (will help site performance post-initial page load) ~~
   - i thought we already minified? (we compress the files on codeship before deploy)
   - [Django Gzip middleware](https://docs.djangoproject.com/en/1.8/ref/middleware/#module-django.middleware.gzip) - there seems to be security concerns with gzip
     - [potential patch for BREACH exploit](https://github.com/wnyc/breach_buster) - not sure about actual effectiveness, I'll need to study the exploit
@@ -71,18 +76,19 @@ In no particular order...
 
 # Scripts
   - make a script directory with the following
-    - script to run pylint (already checked in)
-    - script to generate coverage report
-    - deployment script (i have a fabfile, would need to make it a little more robust, pretty simple)
+    - ~~ script to run pylint (already checked in) ~~
+    - ~~ script to generate coverage report ~~
+    - ~~ deployment script (I have a fabfile, would need to make it a little more robust, pretty simple) ~~
     - etc
 
 # Dev Database
-  - i've just been creating data as i go, @allanlasser started a script to help populate the database initially
+  - I've just been creating data as i go, @allanlasser started a script to help populate the database initially
   - we could just use a copy of the production database
     - will help expose performance issues with large amounts of data
     - makes debugging data specific errors easier as we could easily recreate them locally
     - this would involve downloading a very large amount of data
     - [Heroku Export PG](https://devcenter.heroku.com/articles/heroku-postgres-import-export)
+  - This is now in the fabfile
 
 ## Data Security
 @mitch related to this, what's the state of database backups? How is that done, how could it be done better?
