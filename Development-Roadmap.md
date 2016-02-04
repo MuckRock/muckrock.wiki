@@ -38,6 +38,7 @@ In no particular order...
   - when we upgrade django is probably a good time to upgrade other third party libraries as well
   - We could use [Django Package Monitor](https://github.com/yunojuno/django-package-monitor) or https://requires.io/ to keep track of packages which need to be updated
     - I installed Django Package Monitor
+  - pipdeptree is useful for seeing which packages depend on others
 
 # Settings
   - settings could be better organized
@@ -61,7 +62,6 @@ In no particular order...
     - [cProfile Middleware](https://github.com/omarish/django-cprofile-middleware)
     - [Request History Panel](https://github.com/djsutho/django-debug-toolbar-request-history)
   - new relic
-     - I find new relic impossible to decipher and it doesn't seem to correlate to anything
   - have staff report slow pages
   - ~~ run [page speed](https://developers.google.com/speed/pagespeed/) and [yslow](http://www.yslow.org) and other similar tools ~~
 
