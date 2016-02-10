@@ -5,3 +5,7 @@ Staging Branch is what is deployed to staging.  Code checked in to github stagin
 Dev is where development should take place.  Master should always track dev, nothing should be checked in to master without it being on dev.  If you want to make a small change you can make it directly on dev, then merge it into master (when on the `master` branch, use the command `git merge dev --no-ff`). Larger changes should be made on feature branches and then merged into dev.  Code checked in to github dev branch will be tested and pylinted, but not deployed.
 
 Feature branches should be made for large changes where they can be worked on.  Dev should be merged into them periodically as to not make merging it back to dev overly difficult when the time comes.  They can be merged to staging to be tested on heroku.  They can be merged into dev when completed, then merged to master form dev for deployment.
+
+---
+
+I think something like this might be useful: https://gist.github.com/leesmith/8441773
