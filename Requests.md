@@ -1,7 +1,7 @@
 ## Paying request fees
 
-A request is considered to be payable if its status is `payment` and it does not have a crowdfund (it doesn't matter if this crowdfund is active or not).
-A user can pay for a request if they can edit it and if it is payable.
+A request is considered to be payable if its status is `payment` and it does not have an active crowdfund.
+A user can pay for a request if they can edit the request and if it is payable.
 
 Payments are made to the `<request>/pay` endpoint and crowdfunds are created at the `<request>/crowdfund` endpoint.
 To make a payment, `POST` a valid Stripe token, an email, and an amount to the payment endpoint.
