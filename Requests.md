@@ -1,4 +1,4 @@
-## Paying request fees
+## Paying
 
 A request is considered to be payable if its status is `payment` and it does not have an active crowdfund.
 A user can pay for a request if they can edit the request and if it is payable.
