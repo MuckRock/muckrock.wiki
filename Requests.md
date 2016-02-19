@@ -7,7 +7,7 @@ Payments are made to the `<request>/pay` endpoint and crowdfunds are created at 
 To make a payment, `POST` a valid Stripe token, an email, and an amount to the payment endpoint.
 To make a crowdfund, a valid [`CrowdfundRequestForm`](https://github.com/MuckRock/muckrock/blob/master/muckrock/crowdfund/forms.py#L19) must be submitted.
 When making a payment, a 5% fee is added to the payment amount.
-When creating a crowdfund, a 10% fee is added to the crowdfund goal.
+When creating a crowdfund, a 15% fee is added to the crowdfund goal.
 
 ## Sharing
 
