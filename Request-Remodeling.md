@@ -2,6 +2,8 @@ Our current modeling of requests is basically just an extension of an email thre
 
 # Models
 
+![](https://cloud.githubusercontent.com/assets/136098/13417181/453c35f0-df37-11e5-8243-71365cc41df1.jpg)
+
 ## Request Composition
 
 Core attributes:
