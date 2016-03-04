@@ -141,3 +141,7 @@ The original `Request` can link to all of the forks, which will link back to whe
 This does assume that the conversation on the original request ends once a fork or appeal occurs.  If this is not safe to assume, The `MetaRequest` might point to the `Communication` in the `Request` that represents when the fork/appeal occurred, in order to track when the split happened.
 
 Also note this method allows for arbitrary nesting of forking and appealing on `Request`s.
+
+## Recurring Requests
+
+The `MetaRequest` can have some fields on it to specify recurring intervals, and could auto submit a new `Request`, which will live under the same `MetaReques` at those fixed intervals.  It'd just be like a MultiRequest except to the same agency over time, instead of many different agencies at once.
