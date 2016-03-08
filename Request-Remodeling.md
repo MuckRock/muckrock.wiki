@@ -145,3 +145,7 @@ Also note this method allows for arbitrary nesting of forking and appealing on `
 ## Recurring Requests
 
 The `MetaRequest` can have some fields on it to specify recurring intervals, and could auto submit a new `Request`, which will live under the same `MetaReques` at those fixed intervals.  It'd just be like a MultiRequest except to the same agency over time, instead of many different agencies at once.
+
+## Proxies
+
+TODO smart stuff when filing with a proxy or rejected in need of a proxy
