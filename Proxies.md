@@ -118,11 +118,10 @@ acsmith818@gmail.com
 
 ##Virginia
 #####Name of Filing Agent:
-David Pardo
+Tom Nash
 #####Filing Agent's Address:
-4854 Eisenhower Avenue, Unit 447
-Alexandria, VA 22304
+
 #####Filing Agent's Email:
 
 #####Filing Agent's Telephone: 
-703-829-7432
+
