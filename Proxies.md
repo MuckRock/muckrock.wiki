@@ -36,7 +36,7 @@ The following states have the option of invoking a resident-only restriction on 
 * New Hampshire (Need Two)
 * New Jersey*  (Need Two)
 * Tennessee (All set!)
-* Virginia (Have Two if Pardo is still on board + need to add Nash)
+* Virginia (need to add Nash details)
 
 See below for specifics.
 
