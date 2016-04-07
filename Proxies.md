@@ -71,6 +71,8 @@ pierce.presley@gmail.com
 ##Delaware
 WE STILL NEED TWO PROXIES IN THIS STATE.
 
+##Georgia
+WE STILL NEED TWO PROXIES IN THIS STATE.
 
 ##Missouri
 
