@@ -86,12 +86,33 @@ cattaur@gmail.com
 #####Filing Agent's Telephone: 
 314-498-4850
 
+#####Name of Filing Agent:
+Mike Ziegler
+#####Filing Agent's Address:
+1022 Art Hill Place
+Apartment 1S
+Saint Louis, MO 63139
+#####Filing Agent's Email:
+mike.ziegler.photo@gmail.com
+#####Filing Agent's Telephone: 
+314-420-6708
+
+#####Name of Filing Agent:
+Ryan Cranford
+#####Filing Agent's Address:
+2932 Wabash Avenue
+Kansas City, MO 64109
+#####Filing Agent's Email:
+cranfordinn@gmail.com
+#####Filing Agent's Telephone: 
+816-813-6421
+
 ##Montana
+DO WE NEED A PROXY FOR THIS STATE?
 
 #####Name of Filing Agent:
 
 #####Filing Agent's Address:
-
 
 #####Filing Agent's Email:
 
@@ -102,6 +123,33 @@ Taymon A. Beal
 83 Sunridge Road
 Rindge, NH 03461
 #####Filing Agent's Email:
+#####Telephone: 
+508-794-9629
+
+##New Hampshire
+ONE MORE PROXY NEEDED
+
+##New Jersey
+#####Name of Filing Agent:
+Anthony Robert Connors
+#####Filing Agent's Address:
+132 Lawrence Avenue
+Hasbrouck Heights, N.J. 07604
+#####Filing Agent's Email:
+anthonyroberts@riseup.net
+#####Telephone: 
+201-314-6299
+
+##New Jersey
+#####Name of Filing Agent:
+Kristin Collins
+#####Filing Agent's Address:
+163 JF Kennedy Blvd. Apt 4
+Bayonne, New Jersey 07002
+#####Filing Agent's Email:
+kc201nj@gmail.com
+#####Telephone: 
+201-471-7640
 
 ##Tennessee
 #####Name of Filing Agent:
