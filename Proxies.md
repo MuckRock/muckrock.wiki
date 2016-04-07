@@ -68,6 +68,10 @@ pierce.presley@gmail.com
 #####Filing Agent's Telephone: 
 501-420-2577
 
+##Delaware
+WE STILL NEED TWO PROXIES IN THIS STATE.
+
+
 ##Missouri
 
 #####Name of Filing Agent:
