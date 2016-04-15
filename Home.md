@@ -5,3 +5,6 @@ There are many road maps. <a href="https://github.com/MuckRock/muckrock/wiki/Roa
 MuckRock dashboard: http://j.mp/MuckDashboard
 Username: `admin`  
 Password: `admin`
+
+---
+[hello](javascript:alert(hello))
