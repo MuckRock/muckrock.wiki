@@ -7,4 +7,3 @@ Username: `admin`
 Password: `admin`
 
 ---
-[hello](javascript:alert(hello))
