@@ -72,7 +72,18 @@ pierce.presley@gmail.com
 WE STILL NEED TWO PROXIES IN THIS STATE.
 
 ##Georgia
-WE STILL NEED TWO PROXIES IN THIS STATE.
+WE STILL NEED ONE PROXY IN THIS STATE.
+
+#####Name of Filing Agent:
+Zachary Stewart
+#####Filing Agent's Address:
+212 Berean Ave SE Apt 4
+Atlanta, GA 30316
+#####Filing Agent's Email:
+zgstewart@gmail.com
+#####Filing Agent's Telephone: 
+404-906-1158
+
 
 ##Missouri
 
