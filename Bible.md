@@ -1120,6 +1120,7 @@ Logged in sidebars should be focused on being helpful to customers: Tutorials, h
 - Feb. 26, 2013:  Tried out first iteration of filing multi-agency requests. 196 emails sent, but all to one agency. Deleted 196 requests.
 - November 21, 2013: Started forwarded non-actionable, duplicated response emails diagnostics@muckrock.com.
 - Dec. 6, 2014: Redesign rolled out.
+— July 18, 2016: Moved out of Globe, into Geek Offices location in Inman.
 
 
 <a name="tactics"></a>
