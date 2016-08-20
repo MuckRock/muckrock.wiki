@@ -250,9 +250,17 @@ Learn these so that you can tell people about MuckRock.
 
 <a name="onboarding-staff"></a>
 
-### Who's who?
+### Staff Employment Dates
 
-
+- 1/2012-8/2013 Tom Nash
+- 7/2012-10/15 Shawn Musgrave
+- 8/2012-1/2013 Inkoo Kang
+- 1/2013-8/2014 George LeVines
+- 1/2014-4/2014 Chris Caesar
+- 1/2014-~ Beryl Lipton
+- 5/2014-~ JPatrick Brown
+- 6/2014-~ Allan Lasser
+- 6/2016-~ Caitlin Russell
 
 BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS BIOS.
 
