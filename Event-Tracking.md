@@ -1,6 +1,7 @@
 We track events on MuckRock using [the functionality provided by Google Analytics][GA event docs].
 
 [Here are all the places in our code where we track events.](https://github.com/MuckRock/muckrock/search?utf8=✓&amp;q=ga+send&amp;type=Code) There's two different ways to track an event:
+
 1. Add the name of an event to track to the request session on the server. This event will be sent on the next page load. For example, [see how we track request purchases](https://github.com/MuckRock/muckrock/blob/e67ed0af455587e69053c572df8cc7b7d1c0d952/muckrock/accounts/views.py#L309).
 2. Send the event using JavaScript. Either call the `ga()` global method from inside a JavaScript file, or from an HTML element's event handler attribute, like `onclick` or `onsubmit`. For an example, [see how we track newsletter signups](https://github.com/MuckRock/muckrock/blob/e67ed0af455587e69053c572df8cc7b7d1c0d952/muckrock/templates/lib/newsletter.html#L6).
 
