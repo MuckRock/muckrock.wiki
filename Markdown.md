@@ -2,14 +2,14 @@ We use Markdown for most of our writing on MuckRock.
 
 # Rendering Markdown
 
-We render Markdown using a template filter: `markdown`. Here is a basic example:
+We render [Markdown](http://daringfireball.net/projects/markdown/) using a template filter: [`markdown`](https://github.com/MuckRock/muckrock/blob/master/muckrock/templatetags/templatetags/tags.py#L230-L263). Here is a basic example:
 
 ```
 {% load tags %}
 {{text|markdown}}
 ```
 
-This filter will parse the text, transforming it into HTML, with quotes that are formatted to be curly and auto-linking of plain-text urls. The resulting HTML is then sanitized, which allows only a white-listed group of elements to be rendered. This is for security reasons, so that `<script>` tags cannot be rendered onto pages. The sanitizing process can be bypassed by providing a `safe` argument to the filter, like this:
+This filter will parse the text, transforming it into HTML, with quotes that are formatted to be curly and auto-linking of plain-text urls. The resulting HTML is then sanitized using [`bleach`](https://github.com/mozilla/bleach), which allows only a white-listed group of elements to be rendered. This is for security reasons, so that `<script>` tags cannot be rendered onto pages. The sanitizing process can be bypassed by providing a `safe` argument to the filter, like this:
 
 ```
 {% load tags %}
@@ -17,6 +17,30 @@ This filter will parse the text, transforming it into HTML, with quotes that are
 ```
 
 The only place that text is currently rendered as "safe" is in news article, since staff are the only users who can submit that text.
+
+## Whitelisted elements
+
+* `h1`
+* `h2`
+* `h3`
+* `h4`
+* `h5`
+* `h6`
+* `p`
+* `img`
+* `iframe`
+* `a`
+* `abbr`
+* `acronym`
+* `b`
+* `blockquote`
+* `code`
+* `em`
+* `i`
+* `li`
+* `ol`
+* `strong`
+* `ul`
 
 # Composing Markdown
 
