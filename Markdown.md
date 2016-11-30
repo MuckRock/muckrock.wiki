@@ -28,16 +28,16 @@ Or, you could create an element in a template on your own, like this:
 
 # Rendering Markdown
 
-We render Markdown using a template filter: [`markdown`](https://github.com/MuckRock/muckrock/blob/master/muckrock/templatetags/templatetags/tags.py#L230-L263). Here is a basic example:
+We render Markdown using our [`markdown`](https://github.com/MuckRock/muckrock/blob/master/muckrock/templatetags/templatetags/tags.py#L230-L263) template filter. Here is a basic example:
 
-```
+```django
 {% load tags %}
 {{text|markdown}}
 ```
 
 This filter will parse the text, transforming it into HTML, with quotes that are formatted to be curly and auto-linking of plain-text urls. The resulting HTML is then sanitized using [`bleach`](https://github.com/mozilla/bleach), which allows only a white-listed group of elements to be rendered. This is for security reasons, so that `<script>` tags cannot be rendered onto pages. The sanitizing process can be bypassed by providing a `safe` argument to the filter, like this:
 
-```
+```django
 {% load tags %}
 {{safe_text|markdown:"safe"}}
 ```
