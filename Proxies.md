@@ -45,6 +45,7 @@ The OLD, NON-WORKING spreadsheet of people who submitted [via Google Docs is her
 [The new spreadsheet is here](https://docs.google.com/spreadsheets/d/1rxl8vg5ncRsV7mUl72V96x6oEXdH6Pmg5V-r7lyC-wM/edit)
 
 ##Alabama
+(Hollis Carson privileges must be switched when new proxies submit addresses/change on admin.)
 
 #####Name of Filing Agent:
 Justin Atwell
@@ -76,11 +77,22 @@ pierce.presley@gmail.com
 #####Filing Agent's Telephone: 
 501-420-2577
 
+WE STILL NEED ONE MORE ARKANSAS PROXY.
+
 ##Delaware
-WE STILL NEED TWO PROXIES IN THIS STATE.
+WE STILL NEED ONE MORE PROXY IN THIS STATE.
+
+#####Name of Filing Agent:
+Colleen Murphy
+#####Filing Agent's Address:
+
+
+#####Filing Agent's Email: 
+Cfdm10199@yahoo.com
+#####Filing Agent's Telephone: 
+
 
 ##Georgia
-WE STILL NEED ONE PROXY IN THIS STATE.
 
 #####Name of Filing Agent:
 Zachary Stewart
@@ -92,6 +104,14 @@ zgstewart@gmail.com
 #####Filing Agent's Telephone: 
 404-906-1158
 
+#####Name of Filing Agent:
+Patrick Durusau
+#####Filing Agent's Address:
+
+
+#####Filing Agent's Email:
+patrick@durusau.net
+#####Filing Agent's Telephone: 
 
 ##Missouri
 
@@ -116,26 +136,12 @@ mike.ziegler.photo@gmail.com
 #####Filing Agent's Telephone: 
 314-420-6708
 
-#####Name of Filing Agent:
-Ryan Cranford
-#####Filing Agent's Address:
-2932 Wabash Avenue
-Kansas City, MO 64109
-#####Filing Agent's Email:
-cranfordinn@gmail.com
-#####Filing Agent's Telephone: 
-816-813-6421
-
 ##Montana
-DO WE NEED A PROXY FOR THIS STATE?
-
-#####Name of Filing Agent:
-
-#####Filing Agent's Address:
-
-#####Filing Agent's Email:
+NO ACTUAL OBVIOUS NEED FOR A MONTANA PROXY. PLEASE LET BERYL KNOW IF THIS CHANGES OR IF WE HAVE REASON TO BELIEVE ONE WILL BE NEEDED.
 
 ##New Hampshire
+ONE MORE PROXY NEEDED
+
 #####Name of Filing Agent:
 Taymon A. Beal
 #####Filing Agent's Address:
@@ -145,8 +151,6 @@ Rindge, NH 03461
 #####Telephone: 
 508-794-9629
 
-##New Hampshire
-ONE MORE PROXY NEEDED
 
 ##New Jersey
 #####Name of Filing Agent:
@@ -161,14 +165,13 @@ anthonyroberts@riseup.net
 
 ##New Jersey
 #####Name of Filing Agent:
-Kristin Collins
+Gabriel
 #####Filing Agent's Address:
-163 JF Kennedy Blvd. Apt 4
-Bayonne, New Jersey 07002
+
+
 #####Filing Agent's Email:
-kc201nj@gmail.com
+gabe571@live.com
 #####Telephone: 
-201-471-7640
 
 ##Tennessee
 #####Name of Filing Agent:
@@ -182,12 +185,12 @@ capurvis@fastmail.fm
 252-702-7732
 
 #####Name of Filing Agent:
-Alexander Smith
+James Traynor
 #####Filing Agent's Address:
-220 Blanchard Place
-Nashville, TN 37214
+
+
 #####Filing Agent's Email:
-acsmith818@gmail.com
+jt@jamestraynor.com
 
 ##Virginia
 #####Name of Filing Agent:
@@ -198,3 +201,13 @@ Tom Nash
 
 #####Filing Agent's Telephone: 
 
+#####Name of Filing Agent:
+Joseph Trevithick
+#####Filing Agent's Address:
+1420 W. Abingdon Drive
+Apt 319
+Alexandria, VA 22314
+#####Filing Agent's Email:
+jtrevith@gmail.com
+#####Filing Agent's Telephone: 
+412-512-6509
